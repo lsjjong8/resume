@@ -89,9 +89,9 @@
     <main class="page" id="main" tabindex="-1">
       <!-- 쪽 제목 — 어느 탭에서나 h1이 하나 있도록 화면 전환 밖에 둔다 (다른 탭에서는 글자만 숨긴다) -->
       <div class="hero" id="hero">
-        <span class="hero__kicker">Software Engineer · AI-assisted Development</span>
+        <span class="hero__kicker" lang="en">Software Engineer · AI-assisted Development</span>
         <h1 class="hero__name" id="h-about" tabindex="-1">이승종</h1>
-        <p class="hero__role">Java·Spring / TypeScript·React 개발자<span class="hero__role-sub">// IT 경력 8년</span></p>
+        <p class="hero__role">Java·Spring / TypeScript·React 개발자<span class="hero__role-sub"><span aria-hidden="true">// </span>IT 경력 8년</span></p>
       </div>
 
       <!-- 소개 -->
@@ -368,6 +368,8 @@
           var hash = location.hash.replace(/^#\/?/, "").replace(/^v-/, "");
           var name = hash || "about";
           if (!VIEWS[name]) name = "about";
+          var TITLES = { about: "소개", experience: "경력", projects: "프로젝트", skills: "스킬" };
+          document.title = TITLES[name] + " — 이승종 | SW 개발자 이력서";
           document.querySelectorAll(".view").forEach(function (view) {
             view.classList.toggle("is-active", view.id === VIEWS[name]);
           });

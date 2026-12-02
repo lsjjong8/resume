@@ -415,7 +415,7 @@ a.contact-badge:hover {
   outline: none;
 }
 
-.card:focus-within {
+.card:has(.card__link:focus-visible) {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }

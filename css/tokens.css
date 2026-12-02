@@ -18,15 +18,15 @@
   --color-accent-ink: #3d3fa3;
   --color-accent-soft: #f1f1fa;
   --color-accent-line: #d9d9ee;
-  --color-plum: #a73071;  /* 보조 — 로고 그라데이션의 끝(자두) */
-  --color-plum-line: #ecc8da;
+  --color-plum: #8a3d9e;  /* 보조 — 로고 그라데이션의 끝(보라) */
+  --color-plum-line: #e2cdec;
   --color-orange: #e8742a;       /* 보조의 보조 — 남보라의 보색. 점 같은 장식용 */
   --color-orange-ink: #a84d16;   /* 주황 글자용(흰 바탕 5.6:1) — 「결과」 */
   --color-btn: #1f2433;
   --color-btn-ink: #ffffff;
   --color-on-accent: #ffffff;
   --brand-from: #494bbd;  /* 로고·파비콘 그라데이션 시작(남보라) */
-  --brand-to: #a73071;    /* 끝(자두색) */
+  --brand-to: #8a3d9e;    /* 끝(보라) */
 
   /* 그림자 */
   --shadow-sm: 0 1px 2px rgba(20, 30, 50, 0.04), 0 8px 24px -14px rgba(20, 40, 80, 0.14);
@@ -107,8 +107,8 @@
     --color-accent-ink: #b3b4f5;
     --color-accent-soft: #1b1c33;
     --color-accent-line: #34356a;
-    --color-plum: #e09ac0;
-    --color-plum-line: #5a2f45;
+    --color-plum: #c9a3e6;
+    --color-plum-line: #45304f;
     --color-orange: #f0954a;
     --color-orange-ink: #f5ad70;
     --color-btn: #e3e6ee;
@@ -146,8 +146,8 @@
     --color-accent-ink: #3d3fa3;
     --color-accent-soft: #f1f1fa;
     --color-accent-line: #d9d9ee;
-    --color-plum: #a73071;
-    --color-plum-line: #ecc8da;
+    --color-plum: #8a3d9e;
+    --color-plum-line: #e2cdec;
     --color-orange: #e8742a;
     --color-orange-ink: #a84d16;
     --shadow-sm: none;

@@ -38,14 +38,15 @@
   width: 31px;
   height: 31px;
   border-radius: 9px;
-  background: var(--color-accent);
-  color: var(--color-on-accent);
+  /* 로고는 화면 색과 관계없이 같은 브랜드 그라데이션(파비콘과 같음) */
+  background: linear-gradient(135deg, var(--brand-from), var(--brand-to));
+  color: #ffffff;
   font-size: var(--fs-md);
   font-weight: var(--fw-heavy);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 10px -3px color-mix(in srgb, var(--color-accent) 60%, transparent);
+  box-shadow: 0 4px 10px -3px color-mix(in srgb, var(--brand-from) 55%, transparent);
 }
 
 .nav__tabs {

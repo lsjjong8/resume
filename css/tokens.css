@@ -14,13 +14,15 @@
   --color-faint: #6b7280;  /* 흰 바탕 대비 4.8:1 */
   --color-line: #e8eaee;
   --color-line-soft: #f1f2f5;
-  --color-accent: #4f46e5;
-  --color-accent-ink: #4338ca;
-  --color-accent-soft: #eef0ff;
-  --color-accent-line: #dadcfb;
+  --color-accent: #494bbd;      /* 차분한 남보라 — 개편 전 이력서 색 */
+  --color-accent-ink: #3d3fa3;
+  --color-accent-soft: #f1f1fa;
+  --color-accent-line: #d9d9ee;
   --color-btn: #171b23;
   --color-btn-ink: #ffffff;
   --color-on-accent: #ffffff;
+  --brand-from: #494bbd;  /* 로고·파비콘 그라데이션 시작(남보라) */
+  --brand-to: #a73071;    /* 끝(자두색) */
 
   /* 그림자 */
   --shadow-sm: 0 1px 2px rgba(20, 30, 50, 0.04), 0 8px 24px -14px rgba(20, 40, 80, 0.14);
@@ -96,9 +98,9 @@
     --color-faint: #8a93a1;  /* 어두운 카드 대비 5.5:1 */
     --color-line: #252a34;
     --color-line-soft: #1c2028;
-    --color-accent: #8b85ff;
-    --color-accent-ink: #a5a1ff;
-    --color-accent-soft: #1c1d38;
+    --color-accent: #9b9df0;
+    --color-accent-ink: #b3b4f5;
+    --color-accent-soft: #1b1c33;
     --color-accent-line: #34356a;
     --color-btn: #e9edf4;
     --color-btn-ink: #0d0f14;
@@ -131,10 +133,10 @@
     --color-faint: #6b7280;
     --color-line: #e8eaee;
     --color-line-soft: #f1f2f5;
-    --color-accent: #4f46e5;
-    --color-accent-ink: #4338ca;
-    --color-accent-soft: #eef0ff;
-    --color-accent-line: #dadcfb;
+    --color-accent: #494bbd;
+    --color-accent-ink: #3d3fa3;
+    --color-accent-soft: #f1f1fa;
+    --color-accent-line: #d9d9ee;
     --shadow-sm: none;
     --shadow-lg: none;
     color-scheme: light;

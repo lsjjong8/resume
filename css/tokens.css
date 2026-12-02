@@ -14,11 +14,14 @@
   --color-faint: #636a7a;
   --color-line: #e3e6ee;
   --color-line-soft: #eef0f5;
-  --color-accent: #39468f;      /* 남색 — 개편 전 남보라(#494bbd)를 더 깊고 차분하게 */
-  --color-accent-ink: #2f3a7a;
-  --color-accent-soft: #eceef8;
-  --color-accent-line: #d4d8ec;
-  --color-plum: #8a3a63;  /* 자두 — 「결과」 한 곳에만 */
+  --color-accent: #494bbd;      /* 주 색 — 로고 그라데이션의 시작(남보라) */
+  --color-accent-ink: #3d3fa3;
+  --color-accent-soft: #f1f1fa;
+  --color-accent-line: #d9d9ee;
+  --color-plum: #a73071;  /* 보조 — 로고 그라데이션의 끝(자두) */
+  --color-plum-line: #ecc8da;
+  --color-orange: #e8742a;       /* 보조의 보조 — 남보라의 보색. 점 같은 장식용 */
+  --color-orange-ink: #a84d16;   /* 주황 글자용(흰 바탕 5.6:1) — 「결과」 */
   --color-btn: #1f2433;
   --color-btn-ink: #ffffff;
   --color-on-accent: #ffffff;
@@ -70,10 +73,11 @@
   --space-13: 52px;
 
   /* 모서리 */
-  --radius-sm: 7px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 18px;
+  /* 모서리 — 크기에 따라 다르게: 작은 이름표 6 · 카드 8 · 큰 묶음 12 · 가장 큰 칸 16 */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
   --radius-pill: 999px;
 
   /* 배치 */
@@ -99,11 +103,14 @@
     --color-faint: #8b92a3;
     --color-line: #282d39;
     --color-line-soft: #1f232c;
-    --color-accent: #a3adf0;
-    --color-accent-ink: #b9c0f5;
-    --color-accent-soft: #1f2340;
-    --color-accent-line: #363d6b;
-    --color-plum: #e09ac0;  /* 자두 — 「결과」 한 곳에만 */
+    --color-accent: #9b9df0;
+    --color-accent-ink: #b3b4f5;
+    --color-accent-soft: #1b1c33;
+    --color-accent-line: #34356a;
+    --color-plum: #e09ac0;
+    --color-plum-line: #5a2f45;
+    --color-orange: #f0954a;
+    --color-orange-ink: #f5ad70;
     --color-btn: #e3e6ee;
     --color-btn-ink: #12141b;
     --color-on-accent: #12141b;
@@ -135,11 +142,14 @@
     --color-faint: #636a7a;
     --color-line: #e3e6ee;
     --color-line-soft: #eef0f5;
-    --color-accent: #39468f;
-    --color-accent-ink: #2f3a7a;
-    --color-accent-soft: #eceef8;
-    --color-accent-line: #d4d8ec;
-    --color-plum: #8a3a63;  /* 자두 — 「결과」 한 곳에만 */
+    --color-accent: #494bbd;
+    --color-accent-ink: #3d3fa3;
+    --color-accent-soft: #f1f1fa;
+    --color-accent-line: #d9d9ee;
+    --color-plum: #a73071;
+    --color-plum-line: #ecc8da;
+    --color-orange: #e8742a;
+    --color-orange-ink: #a84d16;
     --shadow-sm: none;
     --shadow-lg: none;
     color-scheme: light;

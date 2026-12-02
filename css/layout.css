@@ -109,7 +109,6 @@
 }
 
 /* 쪽 제목(h1) — 소개 탭 밖에서는 글자만 숨겨 읽기 장치에는 남긴다 */
-.js .hero--compact .hero__kicker,
 .js .hero--compact .hero__role {
   display: none;
 }
@@ -172,7 +171,7 @@
   width: 4px;
   height: 1.05em;
   border-radius: 3px;
-  background: var(--color-accent);
+  background: linear-gradient(var(--brand-from), var(--brand-to));
 }
 
 .lead {
@@ -234,10 +233,6 @@
   }
 
   /* 모든 탭을 펼쳐 찍으므로 쪽 제목도 전부 보인다 */
-  .js .hero--compact .hero__kicker {
-    display: inline-flex;
-  }
-
   .js .hero--compact .hero__role {
     display: block;
   }

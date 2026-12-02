@@ -43,7 +43,7 @@
 }
 
 .hero__contact {
-  margin-top: var(--space-8);
+  margin-top: var(--space-10);
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
@@ -81,7 +81,7 @@ a.contact-badge:hover {
 /* 4-2. 숫자 카드 */
 /* 숫자 카드 위 작은 제목 — 「하는 일」 설명 다음에 숫자가 이어지게 한다 */
 .stats__title {
-  margin-top: var(--space-13);
+  margin-top: var(--space-16);
   font-size: 0.98rem;
   font-weight: var(--fw-bold);
   color: var(--color-strong);
@@ -128,7 +128,7 @@ a.contact-badge:hover {
 
 /* 4-3. 강점 3칸 */
 .focus {
-  margin-top: var(--space-10);
+  margin-top: var(--space-14);
   padding: var(--space-8);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-xl);
@@ -187,7 +187,7 @@ a.contact-badge:hover {
 }
 
 .job + .job {
-  margin-top: var(--space-14);
+  margin-top: var(--space-18);
 }
 
 .job::before {
@@ -241,7 +241,7 @@ a.contact-badge:hover {
 
 /* 4-5. 프로젝트 카드 (경력 안) */
 .work {
-  margin-top: var(--space-6);
+  margin-top: var(--space-8);
   padding: var(--space-6);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
@@ -299,7 +299,7 @@ a.contact-badge:hover {
 
 /* 4-6. 문제 → 해결 → 결과 상자 */
 .trouble {
-  margin-top: var(--space-5);
+  margin-top: var(--space-6);
   padding: 14px 18px;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -325,7 +325,7 @@ a.contact-badge:hover {
 
 /* 4-7. 펼쳐 보기 */
 .more {
-  margin-top: var(--space-4);
+  margin-top: var(--space-6);
 }
 
 .more__toggle {
@@ -379,7 +379,7 @@ a.contact-badge:hover {
 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-7);
+  gap: var(--space-8);
 }
 
 .card {
@@ -615,7 +615,7 @@ a.contact-badge:hover {
 
 /* 4-10. 학력·자격 판 */
 .info {
-  margin-top: var(--space-10);
+  margin-top: var(--space-14);
   padding: var(--space-8);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-xl);
@@ -625,7 +625,7 @@ a.contact-badge:hover {
 .info__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-10);
+  gap: var(--space-13);
 }
 
 .info__heading {
@@ -676,7 +676,7 @@ a.contact-badge:hover {
 
 /* 4-11. 공통 작은 부품 */
 .bullets {
-  margin-top: var(--space-4);
+  margin-top: var(--space-5);
   padding: 0;
   list-style: none;
   display: flex;
@@ -704,7 +704,7 @@ a.contact-badge:hover {
 }
 
 .chips {
-  margin-top: var(--space-4);
+  margin-top: var(--space-6);
   display: flex;
   flex-wrap: wrap;
   gap: 6px;

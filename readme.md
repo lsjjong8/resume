@@ -21,6 +21,7 @@ JSP 화면이 많은 Java·Spring 공공 시스템을 운영·고도화했고, �
 
 - **퍼스널 컬러·헤어스타일 제안 웹** ([바로 써 보기](https://lsjjong8.github.io/personal-color-hairstyle-app/) · [GitHub](https://github.com/lsjjong8/personal-color-hairstyle-app)) — 사진이 기기를 떠나지 않는 브라우저 안 처리, 자동 시험 588개, React 19·TypeScript·MediaPipe
 - **AI 에이전트 작업 체계 설계·운영** ([규칙·스킬 묶음](https://github.com/lsjjong8/claude-share)) — 기기 3대·9개 작업 흐름 운영, 저장소 4개·커밋 약 2,170건
+- **코딩 여관 — AI 작업을 눈에 보이는 마을로** (비공개 저장소) — 여러 에이전트 세션·예약 작업·검토를 도트 그림 판타지 마을의 건물·주민·몬스터로 보여 주는 상태판 설계. 이슈 = 토벌, 리뷰어 2명 교차 검토 = 시련의 탑, 감사 결과 = 장비 단계. 설계 결정 12건 문서화, 화면 구현 전
 
 ## 경력
 

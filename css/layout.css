@@ -1,0 +1,199 @@
+/* =========================================================
+   3. 배치 — 위쪽 메뉴, 본문 폭, 탭 화면 전환, 절 제목, 인쇄.
+   ========================================================= */
+
+/* 3-1. 위쪽 메뉴 */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--color-bg) 86%, transparent);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.nav__inner {
+  max-width: var(--page-max);
+  height: var(--nav-height);
+  margin: 0 auto;
+  padding: 0 var(--page-gutter);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.nav__brand {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-heavy);
+  color: var(--color-strong);
+  letter-spacing: -0.02em;
+}
+
+.nav__logo {
+  width: 31px;
+  height: 31px;
+  border-radius: 9px;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px -3px color-mix(in srgb, var(--color-accent) 60%, transparent);
+}
+
+.nav__tabs {
+  display: flex;
+  gap: 3px;
+}
+
+.nav__tab {
+  padding: var(--space-2) var(--space-4);
+  border-radius: 9px;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  color: var(--color-muted);
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+}
+
+.nav__tab:hover {
+  color: var(--color-strong);
+  background: var(--color-line-soft);
+}
+
+.nav__tab[aria-current="page"] {
+  color: var(--color-accent-ink);
+  background: var(--color-accent-soft);
+  font-weight: var(--fw-semibold);
+}
+
+.nav__github {
+  margin-left: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-btn);
+  color: var(--color-btn-ink);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+}
+
+.nav__github:hover {
+  opacity: 0.9;
+}
+
+/* 3-2. 본문 */
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--space-13) var(--page-gutter) 110px;
+}
+
+/* 3-3. 탭 화면 전환
+   스크립트가 돌 때만 한 번에 한 화면을 보여 준다.
+   스크립트가 꺼져 있으면 모든 화면이 차례로 보인다. */
+.js .view {
+  display: none;
+}
+
+.js .view.is-active {
+  display: block;
+  animation: view-fade 0.32s ease;
+}
+
+.view + .view {
+  margin-top: var(--space-13);
+}
+
+.js .view + .view {
+  margin-top: 0;
+}
+
+@keyframes view-fade {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 3-4. 절 제목과 머리글 */
+.section-title {
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-heavy);
+  color: var(--color-strong);
+  letter-spacing: -0.02em;
+}
+
+.section-title::before {
+  content: "";
+  width: 4px;
+  height: 1.05em;
+  border-radius: 3px;
+  background: var(--color-accent);
+}
+
+.lead {
+  max-width: 68ch;
+  margin-bottom: var(--space-8);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-muted);
+}
+
+/* 3-5. 좁은 화면 */
+@media (max-width: 760px) {
+  .nav__inner {
+    gap: var(--space-2);
+  }
+
+  .nav__brand-text,
+  .nav__github {
+    display: none;
+  }
+
+  .nav__tabs {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav__tab {
+    padding: 7px 9px;
+    font-size: var(--fs-sm);
+  }
+
+  .page {
+    padding: 36px var(--page-gutter) 84px;
+  }
+}
+
+/* 3-6. 인쇄 — 탭을 모두 펼쳐 한 문서로 찍는다 */
+@media print {
+  .nav {
+    display: none;
+  }
+
+  .js .view {
+    display: block;
+    animation: none;
+  }
+
+  .view + .view,
+  .js .view + .view {
+    margin-top: var(--space-7);
+  }
+}

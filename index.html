@@ -2,7 +2,7 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>이승종 | SW 개발자 이력서</title>
     <meta
       name="description"
@@ -34,14 +34,8 @@
           "email": "lsjjong8@naver.com",
           "description": "Java·Spring 공공 시스템을 운영·고도화했고, 지금은 TypeScript·React로 문서 편집기 개발을 이끌고 있는 IT 경력 8년의 SW 개발자입니다.",
           "sameAs": ["https://github.com/lsjjong8"],
-          "worksFor": {
-            "@type": "Organization",
-            "name": "아토스"
-          },
-          "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "충남대학교"
-          },
+          "worksFor": { "@type": "Organization", "name": "아토스" },
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "충남대학교" },
           "knowsAbout": [
             "TypeScript",
             "React",
@@ -49,11 +43,13 @@
             "VS Code Extension API",
             "Java",
             "Spring Framework",
+            "JSP",
             "PostgreSQL",
             "Oracle",
             "Docker",
             "GitHub Actions",
             "CI/CD",
+            "AI 에이전트 기반 개발",
             "시스템 운영",
             "개발 표준화",
             "배포 자동화",
@@ -63,356 +59,322 @@
       }
     </script>
 
-    <!-- 폰트 -->
+    <!-- 스크립트가 돌면 탭 화면 전환을 켠다 (꺼져 있으면 모든 화면이 차례로 보인다) -->
+    <script>document.documentElement.classList.add("js");</script>
+
     <link
       rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-
-    <link rel="stylesheet" href="css/normalize.css" />
-    <link rel="stylesheet" href="css/main.css" />
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <!-- 순서가 중요하다: 토큰 → 기본 → 배치 → 부품 -->
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
   </head>
   <body>
-    <div class="container">
-      <section>
-        <p class="eyebrow">Java·Spring / TypeScript·React 개발자</p>
-        <h1>
-          <p>안녕하세요,</p>
-          <p>이승종입니다<span class="period-mark">.</span></p>
-        </h1>
-        <p class="big-paragraph">
-          <strong>Java·Spring</strong> 공공 시스템을 운영·고도화했고,
-          지금은 <strong>TypeScript·React</strong>로 문서 편집기 개발을 이끌고 있는
-          IT 경력 8년의 SW 개발자입니다.
+    <nav class="nav" aria-label="이력서 메뉴">
+      <div class="nav__inner">
+        <a class="nav__brand" href="#/about"><span class="nav__logo" aria-hidden="true">이</span><span class="nav__brand-text">이승종</span></a>
+        <div class="nav__tabs">
+          <a class="nav__tab" data-route="about" href="#/about">소개</a>
+          <a class="nav__tab" data-route="experience" href="#/experience">경력</a>
+          <a class="nav__tab" data-route="projects" href="#/projects">프로젝트</a>
+          <a class="nav__tab" data-route="skills" href="#/skills">스킬</a>
+        </div>
+        <a class="nav__github" href="https://github.com/lsjjong8">GitHub ↗</a>
+      </div>
+    </nav>
+
+    <main class="page">
+      <!-- 소개 -->
+      <section class="view" id="v-about" aria-label="소개">
+        <span class="hero__kicker">Software Engineer · AI-assisted Development</span>
+        <h1 class="hero__name">이승종</h1>
+        <p class="hero__role">Java·Spring / TypeScript·React 개발자<span class="hero__role-sub">// IT 경력 8년</span></p>
+        <p class="hero__summary">
+          <strong>Java·Spring</strong> 공공 시스템을 운영·고도화했고, 지금은 <strong>TypeScript·React</strong>로
+          문서 편집기 개발을 이끌고 있습니다. <strong>AI 에이전트</strong>로 개발하며 코드 검토 체계를 만들어 쓰고,
+          여러 에이전트 작업을 동시에 운영합니다. 사람이 판단하고 AI가 실행하는 개발 방식을 팀에 정착시키는 일에 관심이 있습니다.
         </p>
-        <p class="paragraph">
-          약 10명 팀에서 병합된 PR의 약 21%를 맡았고,
-          <strong>AI 에이전트</strong>로 개발하며 코드 검토 체계를 운영하고, 여러 에이전트 작업을 동시에 운영합니다.
-          사람이 판단하고 AI가 실행하는 개발 방식을 팀에 정착시키는 일에 관심이 있습니다.
-        </p>
-      </section>
-      <section>
-        <h2>Experience<span class="period-mark">.</span></h2>
-        <div class="row">
-          <div class="row-left">
-            <h3>아토스</h3>
-            <span class="role">SW개발 / 연구개발 과제 수행</span>
-            <span>
-              <time datetime="2025-07">2025.07</time>
-              &nbsp;~&nbsp;
-              재직중
-            </span>
+        <div class="hero__contact">
+          <a class="contact-badge" href="mailto:lsjjong8@naver.com"><span class="contact-badge__key">MAIL</span>lsjjong8@naver.com</a>
+          <a class="contact-badge" href="https://github.com/lsjjong8"><span class="contact-badge__key">GIT</span>github.com/lsjjong8</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="stat__value">21<span class="stat__unit">%</span></div><div class="stat__label">약 10명 팀 저장소의 병합 PR 2,670건 중 552건 담당</div></div>
+          <div class="stat"><div class="stat__value">5<span class="stat__unit">개 형식</span></div><div class="stat__label">PDF·DOCX·HWPX·HTML·MD 내보내기 통합</div></div>
+          <div class="stat"><div class="stat__value">800<span class="stat__unit">+</span></div><div class="stat__label">운영 중인 단위·화면 요소 시험 파일</div></div>
+          <div class="stat"><div class="stat__value">95<span class="stat__unit">%</span></div><div class="stat__label">공공 SI 계속 사업 수주율 (18/19건)</div></div>
+        </div>
+
+        <div class="focus">
+          <div class="focus__grid">
+            <div>
+              <h2 class="focus__title">편집기 개발</h2>
+              <p class="focus__text">VS Code 기반 모델링 도구의 문서 편집기 개발 주도(2026.02~). 22개 패키지(편집기 6개 포함)가 쓰는 공통 데이터 연결 규격 설계·구축.</p>
+            </div>
+            <div>
+              <h2 class="focus__title">AI 에이전트 개발 방식</h2>
+              <p class="focus__text">구조·보안·성능·스타일 4개 관점 병렬 코드 검토 체계 설계. 구현은 에이전트에게 맡기고 설계·검토·결정은 직접.</p>
+            </div>
+            <div>
+              <h2 class="focus__title">운영·표준화</h2>
+              <p class="focus__text">JSP 기반 공공 시스템의 JDK·커넥션 풀 현대화와 환경 분리, 좌표계 표준화, 배포 경로를 GitHub Actions 하나로 통합.</p>
+            </div>
           </div>
-          <div class="row-right">
-            <div class="project">
-              <h4>VS Code 기반 모델링 도구의 문서 편집기 개발<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2026-02">2026.02</time>
-                &nbsp;~&nbsp;
-                현재
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>산업통상자원부 연구개발 과제 「첨단산업용 시스템엔지니어링 웹기반 모델링 도구 개발」 - 시스템 설계 정보를 문서로 작성하는 편집기. 설계 데이터를 문서에 넣으면 데이터가 바뀔 때 문서도 자동으로 갱신됨</p>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>TypeScript, React, Node.js, VS Code Extension API, pnpm, Vitest, GitHub Actions, Claude Code</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li><strong>편집기 개발 주도:</strong> 편집기 관련 PR 315건 병합</li>
-                <li><strong>내보내기 통합:</strong> PDF·워드(DOCX)·한글(HWPX)·HTML·마크다운 5개 형식의 내보내기를 하나의 처리 과정으로 통합하고, 형식 사이의 출력 일관성(쪽 나눔 포함) 개선</li>
-                <li><strong>공통 규격 설계:</strong> 22개 패키지(편집기 6개 포함)가 함께 쓰는 데이터 연결 규격 설계·구축</li>
-                <li><strong>보안 강화:</strong> 외부 콘텐츠를 격리하고, 허용된 폴더 밖 파일 접근을 차단</li>
-                <li><strong>팀 개발 규칙:</strong> 자동 검사(CI) 절차 보강·운영, 설계 결정 기록(ADR) 48건 작성, 단위·화면 요소 시험 파일 800여 개 운영, 동료 PR 56건 검토</li>
-                <li><strong>AI 에이전트 활용 개발:</strong> 코드 검토(구조·보안·성능·스타일 4개 관점)를 병렬로 수행하는 개인 개발용 검토 체계 설계·운영(2026.06~), 여러 에이전트 작업을 동시에 운영 - 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 하는 방식으로 개발</li>
-                <li class="summary">→ 약 10명 팀에서 저장소 전체에서 병합된 PR 2,670건 중 552건(약 21%) 담당</li>
+        </div>
+      </section>
+
+      <!-- 경력 -->
+      <section class="view" id="v-experience" aria-labelledby="h-experience">
+        <h2 class="section-title" id="h-experience">경력</h2>
+        <p class="lead">공공 SI 제안부터 시스템 운영, 기술 교육을 거쳐 지금은 연구개발 과제의 편집기 개발을 맡고 있습니다.</p>
+
+        <div class="timeline">
+          <div class="job">
+            <div class="job__head"><span class="job__company">아토스</span><span class="job__period">2025.07 – 재직중</span></div>
+            <div class="job__meta">SW개발 · 연구개발 과제 수행</div>
+
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">VS Code 기반 모델링 도구의 문서 편집기 개발</h3>
+                  <div class="work__sub">2026.02 – 현재 · 산업통상자원부 연구개발 과제 「첨단산업용 시스템엔지니어링 웹기반 모델링 도구 개발」</div>
+                </div>
+                <div class="metric"><div class="metric__value">PR 315건</div><div class="metric__label">편집기 관련 병합 PR</div></div>
+              </div>
+              <ul class="bullets">
+                <li><b>5개 내보내기 형식</b>(PDF·DOCX·HWPX·HTML·마크다운)을 하나의 처리 과정으로 통합하고, 형식 사이의 출력 일관성(쪽 나눔 포함) 개선</li>
+                <li><b>22개 패키지(편집기 6개 포함)</b>가 함께 쓰는 데이터 연결 규격 설계·구축</li>
+                <li><b>AI 에이전트 활용 개발</b> — 4개 관점 병렬 코드 검토 체계(개인 개발용, 2026.06~) 설계·운영, 구현은 에이전트에게 맡기고 설계·검토·결정은 직접</li>
               </ul>
-              <h5>Trouble Shooting<span class="period-mark">.</span></h5>
               <div class="trouble">
-                <p><strong>문제</strong>쪽 나누기 규칙(제목이 쪽 끝에 홀로 남지 않게 하는 등)을 넣자, PDF 내보내기가 쪽을 나눌 때마다 문서 전체를 다시 배치해 100쪽 문서에서 배치가 32번 일어나며 크게 느려짐</p>
-                <p><strong>해결</strong>계측으로 원인을 찾고, 쪽 나눌 자리를 미리 표시한 뒤 문서 전체는 한 번만 배치하도록 변경. 실제 문서 35개로 쪽 나눔 위치를 대조해 차이 0 확인</p>
-                <p><strong>결과</strong>문서 전체 배치 32회 → 1회</p>
+                <span class="trouble__key">문제</span><span>쪽 나누기 규칙(제목이 쪽 끝에 홀로 남지 않게 하는 등)을 넣자, PDF 내보내기가 쪽을 나눌 때마다 문서 전체를 다시 배치해 100쪽 문서에서 배치가 32번 일어나며 크게 느려짐</span>
+                <span class="trouble__key">해결</span><span>계측으로 원인을 찾고, 쪽 나눌 자리를 미리 표시한 뒤 문서 전체는 한 번만 배치하도록 변경. 실제 문서 35개로 쪽 나눔 위치를 대조해 차이 0 확인</span>
+                <span class="trouble__key">결과</span><span class="trouble__result">문서 전체 배치 32회 → 1회</span>
+              </div>
+              <details class="more">
+                <summary class="more__toggle">자세히</summary>
+                <div class="more__body">
+                  <p>시스템 설계 정보를 문서로 작성하는 편집기. 설계 데이터를 문서에 넣으면 데이터가 바뀔 때 문서도 자동으로 갱신된다.</p>
+                  <ul class="bullets">
+                    <li>보안 강화 — 외부 콘텐츠를 격리하고, 허용된 폴더 밖 파일 접근을 차단</li>
+                    <li>팀 개발 규칙 — 자동 검사(CI) 절차 보강·운영, 설계 결정 기록(ADR) 48건 작성, 단위·화면 요소 시험 파일 800여 개 운영, 동료 PR 56건 검토</li>
+                    <li>여러 에이전트 작업을 동시에 운영</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="chips"><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">VS Code Extension API</span><span class="chip">pnpm</span><span class="chip">Vitest</span><span class="chip">GitHub Actions</span><span class="chip">Claude Code</span></div>
+            </article>
+
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">웹 기반 시스템엔지니어링 프로젝트 관리 도구 개발</h3>
+                  <div class="work__sub">2025.07 – 2026.03 · 개발 표준화와 배포·운영 기반 구축 담당</div>
+                </div>
+                <div class="metric"><div class="metric__value">push 1번</div><div class="metric__label">빌드부터 Cloud Run 배포까지</div></div>
+              </div>
+              <ul class="bullets">
+                <li>여러 곳으로 나뉘어 있던 배포를 <b>GitHub Actions 하나</b>로 통합 — Docker 빌드부터 Google Cloud Run 배포까지 자동화</li>
+                <li>협업 규칙이 없던 팀에 <b>Git Flow</b> 기반 브랜치 전략을 수립해 문서화</li>
+                <li>Prisma 기반 스키마 동기화와 환경 비교 자동화를 도입해 개발·운영 환경 간 불일치 관리</li>
+                <li>Playwright E2E 시험 안정화 개선, ISO/IEC/IEEE 15288 기반 시스템엔지니어링 문서 일부 작성</li>
+              </ul>
+              <div class="trouble">
+                <span class="trouble__key">문제</span><span>배포 경로가 클라우드 빌드 설정 경로와 손으로 돌리는 스크립트·Docker 이미지 업로드 경로 2개로 나뉘어 관리 지점이 여러 곳이고, 어느 쪽이 기준인지 헷갈릴 수 있었음</span>
+                <span class="trouble__key">해결</span><span>GitHub Actions 하나로 코드 받기 → 클라우드 인증 → 이미지 빌드·업로드 → Cloud Run 배포를 묶고, 나머지 경로는 정리한 뒤 배포 가이드 문서 작성</span>
+                <span class="trouble__key">결과</span><span class="trouble__result">배포 경로 2개 → 1개, push 한 번으로 배포</span>
+              </div>
+              <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Supabase(PostgreSQL)</span><span class="chip">Prisma</span><span class="chip">Playwright</span><span class="chip">Docker</span><span class="chip">Cloud Run</span><span class="chip">GitHub Actions</span></div>
+            </article>
+          </div>
+
+          <div class="job job--past">
+            <div class="job__head"><span class="job__company">솔루션테크</span><span class="job__period">2023.09 – 2025.07</span></div>
+            <div class="job__meta">기술교육 · 프로젝트 운영</div>
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">AWS 기반 Java·Spring 백엔드 개발자 양성</h3>
+                  <div class="work__sub">주강사 2개 기수 · 보조강사 약 3개 기수 (기수당 훈련생 5~7명)</div>
+                </div>
+                <div class="metric"><div class="metric__value">절반 이상</div><div class="metric__label">주강사 기수 훈련생 취업</div></div>
+              </div>
+              <ul class="bullets">
+                <li>훈련생이 웹 애플리케이션을 구현·배포까지 하도록 실무 중심 교육</li>
+                <li>팀 프로젝트 운영으로 협업 절차와 클라우드 환경의 웹 아키텍처 구성 지도</li>
+              </ul>
+              <div class="chips"><span class="chip">Java</span><span class="chip">Spring</span><span class="chip">AWS</span></div>
+            </article>
+          </div>
+
+          <div class="job job--past">
+            <div class="job__head"><span class="job__company">에이블정보기술</span><span class="job__period">2020.10 – 2023.04</span></div>
+            <div class="job__meta">시스템 운영·고도화</div>
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">산림청 국유림경영정보시스템 운영 및 유지보수</h3>
+                  <div class="work__sub">2020.10 – 2021.12 · 본청과 지방청이 함께 쓰는 행정망 업무 시스템 (JSP 기반 다수 화면)</div>
+                </div>
+                <div class="metric"><div class="metric__value">JDK 7 → 8</div><div class="metric__label">DBCP → HikariCP</div></div>
+              </div>
+              <ul class="bullets">
+                <li>JDK 7 → JDK 8 업그레이드와 함께 커넥션 풀을 DBCP에서 HikariCP로 전환</li>
+                <li>Maven 설정 정비와 배포 환경 불일치 해소로 빌드 안정성 확보</li>
+                <li><b>Spring Profile</b>로 운영·개발·로컬 설정 분리</li>
+              </ul>
+              <div class="trouble">
+                <span class="trouble__key">문제</span><span>운영·개발·로컬 환경마다 달라야 하는 동작이 코드 곳곳에 직접 써 넣어져 있어, 환경별로 무엇이 다른지 한눈에 알 수 없음</span>
+                <span class="trouble__key">해결</span><span>환경별 동작을 Spring Profile 설정으로 옮겨 코드와 분리</span>
+                <span class="trouble__key">결과</span><span class="trouble__result">여러 곳에 흩어져 있던 환경별 처리를 설정 한곳으로 모음</span>
+              </div>
+              <div class="chips"><span class="chip">Java</span><span class="chip">Spring Framework</span><span class="chip">Maven</span><span class="chip">JSP</span><span class="chip">JavaScript</span><span class="chip">Tibero</span><span class="chip">JBoss</span><span class="chip">Linux</span></div>
+            </article>
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">산림청 공간정보서비스 운영 및 유지보수</h3>
+                  <div class="work__sub">2022.01 – 2023.04 · 산림공간정보서비스(map.forest.go.kr) 운영과 기능 개선</div>
+                </div>
+                <div class="metric"><div class="metric__value">EPSG:5179</div><div class="metric__label">시스템 좌표계 표준화</div></div>
+              </div>
+              <ul class="bullets">
+                <li>시스템 좌표계를 EPSG:5179로 표준화해 데이터 일관성 확보</li>
+                <li>공간정보 DB 인덱싱으로 검색 성능 개선, 공간정보 다운로드·조회 기능 개선</li>
+                <li>외부 배경지도·국토부 Open API 연계 변경 대응, GPKI 표준 API HTML5 전환 대응</li>
+                <li>Web SSL 인증서 적용 (Linux/Windows Server)</li>
+              </ul>
+              <div class="chips"><span class="chip">Java</span><span class="chip">Spring Framework</span><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">SuperMap</span><span class="chip">ArcGIS</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span></div>
+            </article>
+          </div>
+
+          <div class="job job--past">
+            <div class="job__head"><span class="job__company">㈜이노솔루텍</span><span class="job__period">2017.01 – 2019.01</span></div>
+            <div class="job__meta">제안·표준화 · 문서화</div>
+            <article class="work">
+              <div class="work__top">
+                <div>
+                  <h3 class="work__title">공공기관 SI 제안 및 인증 업무</h3>
+                  <div class="work__sub">유지보수·구축 사업 제안 총 36건</div>
+                </div>
+                <div class="metric"><div class="metric__value">95%</div><div class="metric__label">계속 사업 수주 18/19건</div></div>
+              </div>
+              <ul class="bullets">
+                <li>공공기관 SI 제안서·발표 자료 작성 — 신규 사업 수주율 <b>53%</b> (9/17건)</li>
+                <li>ISO/IEC 20000·27001 인증 취득 지원</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 사이드 프로젝트 -->
+      <section class="view" id="v-projects" aria-labelledby="h-projects">
+        <h2 class="section-title" id="h-projects">사이드 프로젝트</h2>
+        <p class="lead">AI 코딩 에이전트와 함께 만든 개인 프로젝트입니다. 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 했습니다.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card__cover"><span class="card__badge" aria-hidden="true">PC</span><span class="card__period">2026.08 – 현재</span></div>
+            <div class="card__body">
+              <div class="card__category">정적 웹 · 브라우저 안 분석</div>
+              <h3 class="card__name">퍼스널 컬러·헤어스타일 제안 웹</h3>
+              <p class="card__desc">사진 한 장으로 12타입 퍼스널 컬러와 얼굴형을 분석해 색 팔레트·염색 색상·컷 방향을 제안합니다. 얼굴 인식과 색 분석을 브라우저 안에서 처리해 사진을 서버로 보내지 않습니다.</p>
+              <ul class="bullets">
+                <li>CIELAB 색공간 판정 규칙과 조명 보정(눈 흰자 기준 색 보정·노출 정규화) 구현</li>
+                <li>공개 구현 5개·상용 서비스 3개를 비교 조사해 판정 기준 설계, 설계 결정을 문서로 기록</li>
+                <li>자동 시험 588개(시험 파일 20개), GitHub Actions로 GitHub Pages 자동 배포</li>
+                <li>측정하지 않은 정확도는 주장하지 않고, 한계를 README 첫머리에 공개</li>
+              </ul>
+              <div class="chips"><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Vitest</span><span class="chip">MediaPipe</span></div>
+              <div class="card__links">
+                <a class="link-chip" href="https://lsjjong8.github.io/personal-color-hairstyle-app/"><span class="link-chip__icon">↗</span>바로 써 보기</a>
+                <a class="link-chip" href="https://github.com/lsjjong8/personal-color-hairstyle-app"><span class="link-chip__icon">$</span>GitHub</a>
               </div>
             </div>
-            <div class="project">
-              <h4>웹 기반 시스템엔지니어링 프로젝트 관리 도구 개발<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2025-07">2025.07</time>
-                &nbsp;~&nbsp;
-                <time datetime="2026-03">2026.03</time>
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>같은 연구개발 과제의 시스템엔지니어링 프로젝트 관리 웹 서비스 - 개발 표준화와 배포·운영 기반 구축 담당</p>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>Next.js, React, Node.js, Supabase(PostgreSQL), Prisma, Zustand, React Query, SCSS, Playwright, Docker, Google Cloud Run, GitHub Actions</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li><strong>배포 자동화:</strong> 여러 곳으로 나뉘어 있던 배포를 GitHub Actions 하나로 통합 - push 한 번으로 Docker 빌드부터 Google Cloud Run 배포까지 자동화</li>
-                <li><strong>협업 규칙:</strong> 협업 규칙이 없던 팀에 Git Flow 기반 브랜치 전략을 수립해 문서화</li>
-                <li><strong>DB 스키마 관리:</strong> Prisma 기반 스키마 동기화와 환경 비교 자동화를 도입해 개발·운영 환경 간 불일치 관리</li>
-                <li><strong>시험·문서:</strong> Playwright E2E 시험 안정화 개선, ISO/IEC/IEEE 15288 기반 시스템엔지니어링 문서 일부 작성</li>
+          </article>
+          <article class="card">
+            <div class="card__cover"><span class="card__badge" aria-hidden="true">AG</span><span class="card__period">2026.08 – 현재</span></div>
+            <div class="card__body">
+              <div class="card__category">개발 방식 설계 · 운영</div>
+              <h3 class="card__name">AI 에이전트 작업 체계</h3>
+              <p class="card__desc">여러 AI 코딩 에이전트 세션이 일을 나눠 맡는 개인 작업 체계입니다. 기기 3대에서 업무·사이드 프로젝트 9개 작업 흐름을 함께 운영합니다.</p>
+              <ul class="bullets">
+                <li>일의 성격(구현·판정·리뷰)별 모델 배정, 사람이 승인하는 지점을 정한 운영 규칙 설계</li>
+                <li>세션 간 인계 문서·우편함·작업 티켓 규칙 설계 (설계 결정 8건 문서화)</li>
+                <li>독립된 AI 리뷰어 2개가 모두 통과해야 반영되는 교차 검토</li>
+                <li>에이전트가 바꾼 코드를 사람이 이해했는지 문제로 확인하는 도구, 픽셀 아트 마을 상태판(제작 중)</li>
+                <li>저장소 4개 · 커밋 약 2,170건</li>
               </ul>
-              <h5>Trouble Shooting<span class="period-mark">.</span></h5>
-              <div class="trouble">
-                <p><strong>문제</strong>배포 경로가 클라우드 빌드 설정 경로와 손으로 돌리는 스크립트·Docker 이미지 업로드 경로 2개로 나뉘어 관리 지점이 여러 곳이고, 어느 쪽이 기준인지 헷갈릴 수 있었음</p>
-                <p><strong>해결</strong>GitHub Actions 하나로 코드 받기 → 클라우드 인증 → 이미지 빌드·업로드 → Cloud Run 배포를 묶고, 나머지 경로는 정리한 뒤 배포 가이드 문서 작성</p>
-                <p><strong>결과</strong>배포 경로 2개 → 1개, push 한 번으로 배포</p>
+              <div class="chips"><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">Node.js</span><span class="chip">Python</span><span class="chip">Shell</span></div>
+              <div class="card__links">
+                <a class="link-chip" href="https://github.com/lsjjong8/claude-share"><span class="link-chip__icon">$</span>규칙·스킬 묶음</a>
               </div>
             </div>
-          </div>
+          </article>
         </div>
-        <div class="row">
-          <div class="row-left">
-            <h3>솔루션테크</h3>
-            <span class="role">기술교육 / 프로젝트 운영</span>
-            <span>
-              <time datetime="2023-09">2023.09</time>
-              &nbsp;~&nbsp;
-              <time datetime="2025-07">2025.07</time>
-            </span>
-          </div>
-          <div class="row-right">
-            <div class="project">
-              <h4>AWS 기반 Java&Spring 백엔드 개발자 양성<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2023-09">2023.09</time>
-                &nbsp;~&nbsp;
-                <time datetime="2025-07">2025.07</time>
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>자바 웹 및 AWS 기반 기술을 활용한 실무 중심 교육 진행 - 주강사 2개 기수, 보조강사 약 3개 기수 (기수당 훈련생 5~7명), 주강사 기수 훈련생 절반 이상 취업</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li>기술을 구조화해 전달하고, 팀 프로젝트 운영을 통해 협업 절차 체득 지도</li>
-                <li>훈련생이 웹 애플리케이션을 구현·배포할 수 있도록 실무 중심 교육</li>
-                <li>클라우드 환경에서의 웹 아키텍처 구성 능력 강화</li>
-                <li class="summary">→ 기술 전달·프로젝트 운영 경험을 통한 협업 역량 강화</li>
-              </ul>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>Java, Spring, AWS</p>
-            </div>
-          </div>
+      </section>
+
+      <!-- 기술·학력·자격 -->
+      <section class="view" id="v-skills" aria-labelledby="h-skills">
+        <h2 class="section-title" id="h-skills">기술 스택</h2>
+        <p class="lead">실무와 개인 프로젝트에서 사용한 기술입니다.</p>
+        <div class="stack">
+          <div class="stack__row"><div class="stack__key">Frontend</div><div class="stack__values"><span>TypeScript</span><span>React</span><span>Next.js</span><span>JavaScript·jQuery</span><span>VS Code Extension</span></div></div>
+          <div class="stack__row"><div class="stack__key">Backend</div><div class="stack__values"><span>Java</span><span>Spring Framework</span><span>JSP</span><span>Node.js</span></div></div>
+          <div class="stack__row"><div class="stack__key">Database</div><div class="stack__values"><span>PostgreSQL</span><span>Oracle</span><span>Tibero</span><span>Supabase</span></div></div>
+          <div class="stack__row"><div class="stack__key">Infra · CI</div><div class="stack__values"><span>Docker</span><span>GitHub Actions</span><span>Google Cloud Run</span><span>Linux</span><span>Windows Server</span></div></div>
+          <div class="stack__row"><div class="stack__key">AI</div><div class="stack__values"><span>Claude Code</span><span>MCP</span><span>다축 코드 검토 체계</span></div></div>
         </div>
-        <div class="row">
-          <div class="row-left">
-            <h3>에이블정보기술</h3>
-            <span class="role">시스템 운영·고도화</span>
-            <span>
-              <time datetime="2020-10">2020.10</time>
-              &nbsp;~&nbsp;
-              <time datetime="2023-04">2023.04</time>
-            </span>
-          </div>
-          <div class="row-right">
-            <div class="project">
-              <h4>산림청 국유림경영정보시스템 운영 및 유지보수<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2020-10">2020.10</time>
-                &nbsp;~&nbsp;
-                <time datetime="2021-12">2021.12</time>
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>산림청 본청과 지방청이 함께 쓰는 행정망 업무 시스템(국유림경영정보시스템, JSP 기반 다수 화면) 운영 및 기능 개선</p>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>Java, Spring Framework, Maven, JSP, JavaScript, Tibero, JBoss, Linux</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li><strong>개발 환경 현대화:</strong> JDK 7 → JDK 8 업그레이드, DBCP → HikariCP 커넥션 풀 전환</li>
-                <li><strong>빌드 정비:</strong> Maven 설정 정비와 배포 환경 불일치 해소로 빌드 안정성 확보</li>
-                <li><strong>환경 분리:</strong> Spring Profile로 운영·개발·로컬 설정 분리</li>
-              </ul>
-              <h5>Trouble Shooting<span class="period-mark">.</span></h5>
-              <div class="trouble">
-                <p><strong>문제</strong>운영·개발·로컬 환경마다 달라야 하는 동작이 코드 곳곳에 직접 써 넣어져 있어, 환경별로 무엇이 다른지 한눈에 알 수 없음</p>
-                <p><strong>해결</strong>환경별 동작을 Spring Profile 설정으로 옮겨 코드와 분리</p>
-                <p><strong>결과</strong>여러 곳에 흩어져 있던 환경별 처리를 설정 한곳으로 모음</p>
-              </div>
+
+        <div class="info">
+          <div class="info__grid">
+            <div>
+              <h3 class="info__heading">학력</h3>
+              <div class="info__row"><div><div class="info__title">충남대학교</div><div class="info__detail">정보통신공학과 · 졸업논문: NCO를 이용한 주파수 신디사이저와 FFT를 이용한 주파수 분석</div></div><div class="info__year">2008.03–2015.02</div></div>
+              <h3 class="info__heading">교육</h3>
+              <div class="info__row"><div><div class="info__title">빅데이터를 활용한 지능형 웹개발자 과정</div><div class="info__detail">비트교육센터</div></div><div class="info__year">2020.02–08</div></div>
+              <div class="info__row"><div><div class="info__title">ISO 27001:2013 정보보호경영시스템</div><div class="info__detail">에이써티</div></div><div class="info__year">2018.10</div></div>
+              <div class="info__row"><div><div class="info__title">네트워크 운영관리</div><div class="info__detail">IT스쿨정보기술교육원</div></div><div class="info__year">2015.12–2016.10</div></div>
             </div>
-            <div class="project">
-              <h4>산림청 공간정보서비스 운영 및 유지보수<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2022-01">2022.01</time>
-                &nbsp;~&nbsp;
-                <time datetime="2023-04">2023.04</time>
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>산림공간정보서비스(map.forest.go.kr) 운영 및 산림공간정보시스템 기능 개선</p>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>Java, Spring Framework, JavaScript, JQuery, SuperMap, ArcGIS, PostgreSQL, Oracle, Linux, Windows Server</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li><strong>데이터 표준화:</strong> 시스템 좌표계를 EPSG:5179로 표준화해 데이터 일관성 확보</li>
-                <li><strong>성능:</strong> 공간정보 DB 인덱싱으로 검색 성능 개선</li>
-                <li><strong>외부 연계:</strong> 외부 배경지도·국토부 Open API 연계 변경 대응, GPKI 표준 API HTML5 전환 대응</li>
-                <li><strong>보안·기능:</strong> Web SSL 인증서 적용(Linux/Windows Server), 공간정보 다운로드·조회 기능 개선</li>
-                <li class="summary">→ 서비스 운영 연속성과 데이터 일관성 강화</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="row-left">
-            <h3>㈜이노솔루텍</h3>
-            <span class="role">제안·표준화 / 문서화</span>
-            <span>
-              <time datetime="2017-01">2017.01</time>
-              &nbsp;~&nbsp;
-              <time datetime="2019-01">2019.01</time>
-            </span>
-          </div>
-          <div class="row-right">
-            <div class="project">
-              <h4>공공기관 SI 제안 및 인증 업무<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2017-01">2017.01</time>
-                &nbsp;~&nbsp;
-                <time datetime="2019-01">2019.01</time>
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>공공기관 SI 분야 유지보수/구축 사업 제안 수행</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li>공공기관 SI 제안서 및 발표 자료 작성</li>
-                <li>ISO/IEC 20000, 27001 인증 취득 지원</li>
-                <li>총 36건 사업 중 신규 사업 수주율 53% (9/17건), 기존 계속 사업의 수주율 95% (18/19건) 달성</li>
-                <li class="summary">→ 문서화·요구사항 정리·표준 대응 역량 확보</li>
-              </ul>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>제안서 작성, 요구사항 분석, ISO 인증 대응</p>
+            <div>
+              <h3 class="info__heading">자격증</h3>
+              <div class="info__row"><div><div class="info__title">광통신사 2급</div><div class="info__detail">대한정보통신기술인협회</div></div><div class="info__year">2017.10</div></div>
+              <div class="info__row"><div><div class="info__title">MCSE</div><div class="info__detail">Microsoft</div></div><div class="info__year">2016.07</div></div>
+              <div class="info__row"><div><div class="info__title">CCNA</div><div class="info__detail">Cisco Systems</div></div><div class="info__year">2016.05</div></div>
+              <div class="info__row"><div><div class="info__title">정보처리기사</div><div class="info__detail">한국산업인력공단</div></div><div class="info__year">2016.05</div></div>
+              <h3 class="info__heading">수상</h3>
+              <div class="info__row"><div><div class="info__title">2013 2차 기업바로알기 경진대회 우수상</div><div class="info__detail">충남대학교 산학협력 선도대학 육성사업단</div></div><div class="info__year">2014.01</div></div>
             </div>
           </div>
         </div>
       </section>
-      <section>
-        <h2>Side Projects<span class="period-mark">.</span></h2>
-        <div class="row">
-          <div class="row-left">
-            <h3>개인 프로젝트</h3>
-            <span class="role">AI 에이전트 활용 개발 · 작업 체계 설계</span>
-          </div>
-          <div class="row-right">
-            <div class="project">
-              <h4>퍼스널 컬러·헤어스타일 제안 웹<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2026-08">2026.08</time>
-                &nbsp;~&nbsp;
-                현재
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>사진 한 장으로 12타입 퍼스널 컬러와 얼굴형을 분석해 색 팔레트·염색 색상·컷 방향을 제안하는 정적 웹 (<a href="https://lsjjong8.github.io/personal-color-hairstyle-app/">바로 써 보기</a> · <a href="https://github.com/lsjjong8/personal-color-hairstyle-app">GitHub</a>)</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li>얼굴 인식(MediaPipe)과 색 분석을 브라우저 안에서 처리하는 서버 없는 구조 설계 - 사진을 서버로 보내지 않음</li>
-                <li>CIELAB 색공간 기반 판정 규칙과 조명 보정(눈 흰자 기준 색 보정·노출 정규화) 구현</li>
-                <li>공개 구현 5개·상용 서비스 3개를 비교 조사해 판정 기준 설계, 주요 설계 결정을 문서로 기록</li>
-                <li>자동 시험 588개(시험 파일 20개)로 판정 규칙 검증, GitHub Actions로 GitHub Pages 자동 배포</li>
-                <li>AI 코딩 에이전트와 함께 개발 - 구현은 에이전트에게 맡기고 설계·검토·결정은 직접</li>
-                <li class="summary">→ 측정하지 않은 정확도는 주장하지 않고, 서비스의 한계를 README 첫머리에 먼저 공개</li>
-              </ul>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>React 19, TypeScript, Vite, Vitest, MediaPipe, GitHub Actions</p>
-            </div>
-            <div class="project">
-              <h4>AI 에이전트 작업 체계 설계·운영<span class="period-mark">.</span></h4>
-              <span>
-                <time datetime="2026-08">2026.08</time>
-                &nbsp;~&nbsp;
-                현재
-              </span>
-              <h5>Description<span class="period-mark">.</span></h5>
-              <p>여러 AI 코딩 에이전트 세션이 일을 나눠 맡는 개인 작업 체계 - 기기 3대에서 업무·사이드 프로젝트 9개 작업 흐름을 함께 운영 (<a href="https://github.com/lsjjong8/claude-share">규칙·스킬 묶음 공개</a>)</p>
-              <h5>Key Contributions<span class="period-mark">.</span></h5>
-              <ul>
-                <li>일의 성격(구현·판정·리뷰)에 따라 모델을 나눠 배정하고, 사람이 승인하는 지점을 정한 운영 규칙 설계</li>
-                <li>세션 간 인계 문서·우편함·작업 티켓 규칙 설계 - 세션이 바뀌어도 맥락이 이어지도록 하고, 설계 결정 8건을 문서로 기록</li>
-                <li>독립된 AI 리뷰어 2개가 모두 통과해야 반영되는 교차 검토 절차 운영</li>
-                <li>에이전트가 바꾼 코드를 사람이 이해했는지 문제로 확인하는 도구 제작</li>
-                <li>에이전트 세션·예약 작업의 상태를 픽셀 아트 마을 화면으로 보여 주는 상태판 제작 중</li>
-                <li class="summary">→ 저장소 4개, 커밋 약 2,170건 운영</li>
-              </ul>
-              <h5>Tech Stack<span class="period-mark">.</span></h5>
-              <p>Claude Code, MCP, Node.js, Python, Shell</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section>
-        <h2>Education<span class="period-mark">.</span></h2>
-        <div class="other">
-          <h3>충남대학교<span class="period-mark">.</span></h3>
-          <span class="role">정보통신공학과</span>
-          <span class="role">
-            <time datetime="2008-03">2008.03</time>
-            &nbsp;~&nbsp;
-            <time datetime="2015-02">2015.02</time>
-            <p>
-              정보통신공학과에서 4년간 공부하며 컴퓨터구조, 자료구조,
-              컴퓨터네트워크, 웹 프로그래밍 등의 과목을 이수하였습니다.
-              졸업논문: NCO를 이용한 주파수 신디사이저와 FFT를 이용한 주파수 분석
-            </p>
-          </span>
-        </div>
-      </section>
-      <section>
-        <h2>Training<span class="period-mark">.</span></h2>
-        <div class="other">
-          <ul>
-            <li>빅데이터를 활용한 지능형 웹개발자 과정 - 비트교육센터 (2020.02 ~ 2020.08)</li>
-            <li>ISO 27001:2013 정보보호경영시스템 - 에이써티 (2018.10)</li>
-            <li>네트워크 운영관리 - IT스쿨정보기술교육원 (2015.12 ~ 2016.10)</li>
-          </ul>
-        </div>
-      </section>
-      <section>
-        <h2>Certifications<span class="period-mark">.</span></h2>
-        <div class="other">
-          <ul>
-            <li>광통신사 2급 - 대한정보통신기술인협회 (2017.10)</li>
-            <li>MCSE (Microsoft Certified Solutions Expert) - Microsoft (2016.07)</li>
-            <li>CCNA (Cisco Certified Network Associate) - Cisco Systems (2016.05)</li>
-            <li>정보처리기사 - 한국산업인력공단 (2016.05)</li>
-          </ul>
-        </div>
-      </section>
-      <section>
-        <h2>Awards<span class="period-mark">.</span></h2>
-        <div class="other">
-          <ul>
-            <li>2013 2차 기업바로알기 경진대회 우수상 - 충남대학교 산학협력 선도대학 육성사업단 (2014.01)</li>
-          </ul>
-        </div>
-      </section>
-      <section>
-        <h2>Skills<span class="period-mark">.</span></h2>
-        <div class="other">
-          <h3>Core Competencies<span class="period-mark">.</span></h3>
-          <ul>
-            <li>시스템 안정화 · 개발 표준화</li>
-            <li>형상관리 · 배포 자동화 (Git, CI/CD, Docker)</li>
-            <li>AI 에이전트 기반 다축 코드 검토 체계</li>
-          </ul>
-        </div>
-        <div class="other">
-          <h3>Development<span class="period-mark">.</span></h3>
-          <ul>
-            <li>TypeScript, React, Node.js, VS Code Extension</li>
-            <li>Java, Spring Framework, JSP, JavaScript·jQuery</li>
-          </ul>
-        </div>
-        <div class="other">
-          <h3>Database & Infra<span class="period-mark">.</span></h3>
-          <ul>
-            <li>PostgreSQL, Oracle, Tibero</li>
-            <li>Linux, Windows Server, Docker, Google Cloud Run</li>
-          </ul>
-        </div>
-      </section>
-      <section>
-        <h2>Contact<span class="period-mark">.</span></h2>
-        <ul>
-          <li>이메일: <a href="mailto:lsjjong8@naver.com">lsjjong8@naver.com</a></li>
-          <li>GitHub: <a href="https://github.com/lsjjong8">https://github.com/lsjjong8</a></li>
-          <li>이력서: <a href="https://lsjjong8.github.io/resume/">https://lsjjong8.github.io/resume/</a></li>
-        </ul>
-      </section>
-    </div>
+    </main>
+
+    <script>
+      // 주소의 #/이름 으로 보여 줄 화면을 고른다. 인쇄할 때는 모든 화면과 「자세히」를 펼친다.
+      (function () {
+        var VIEWS = { about: "v-about", experience: "v-experience", projects: "v-projects", skills: "v-skills" };
+        function route() {
+          var name = location.hash.replace(/^#\//, "") || "about";
+          if (!VIEWS[name]) name = "about";
+          document.querySelectorAll(".view").forEach(function (view) {
+            view.classList.toggle("is-active", view.id === VIEWS[name]);
+          });
+          document.querySelectorAll(".nav__tab").forEach(function (tab) {
+            if (tab.getAttribute("data-route") === name) tab.setAttribute("aria-current", "page");
+            else tab.removeAttribute("aria-current");
+          });
+          window.scrollTo({ top: 0, behavior: "auto" });
+        }
+        window.addEventListener("hashchange", route);
+        window.addEventListener("beforeprint", function () {
+          document.querySelectorAll("details").forEach(function (d) { d.open = true; });
+        });
+        route();
+      })();
+    </script>
   </body>
 </html>

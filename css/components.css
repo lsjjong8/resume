@@ -405,6 +405,25 @@ a.contact-badge:hover {
   box-shadow: var(--shadow-sm);
 }
 
+/* 가로 전체 폭 카드 — 그림을 가로로 긴 띠로 넓게 보인다 */
+.card--wide {
+  grid-column: 1 / -1;
+}
+
+.card--wide .card__cover {
+  aspect-ratio: 3 / 1;
+}
+
+.card--wide .card__shot {
+  object-position: center 70%;
+}
+
+@media (max-width: 760px) {
+  .card--wide .card__cover {
+    aspect-ratio: 16 / 7;
+  }
+}
+
 /* 제목 링크가 카드 전체를 덮어, 카드 어디를 눌러도 저장소로 간다 */
 .card__link {
   color: inherit;

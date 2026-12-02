@@ -179,7 +179,7 @@
                   <h4 class="work__title">웹 기반 시스템엔지니어링 프로젝트 관리 도구 개발</h4>
                   <div class="work__sub">2025.07 – 2026.03 · 개발 표준화와 배포·운영 기반 구축 담당</div>
                 </div>
-                <div class="metric"><div class="metric__value">push 1번</div><div class="metric__label">빌드부터 Cloud Run 배포까지</div></div>
+                <div class="metric"><div class="metric__value">배포 경로 2 → 1</div><div class="metric__label">GitHub Actions로 CI/CD 통합</div></div>
               </div>
               <ul class="bullets">
                 <li>두 갈래로 나뉘어 있던 배포를 <b>GitHub Actions 하나</b>로 통합 — Docker 빌드부터 Google Cloud Run 배포까지 자동화</li>
@@ -190,7 +190,7 @@
               <div class="trouble">
                 <span class="trouble__key">문제</span><span>배포 경로가 클라우드 빌드 설정 경로와 손으로 돌리는 스크립트·Docker 이미지 업로드 경로 2개로 나뉘어 관리 지점이 여러 곳이고, 어느 쪽이 기준인지 헷갈릴 수 있었음</span>
                 <span class="trouble__key">해결</span><span>GitHub Actions 하나로 코드 받기 → 클라우드 인증 → 이미지 빌드·업로드 → Cloud Run 배포를 묶고, 나머지 경로는 정리한 뒤 배포 가이드 문서 작성</span>
-                <span class="trouble__key">결과</span><span class="trouble__result">배포 경로 2개 → 1개, push 한 번으로 배포</span>
+                <span class="trouble__key">결과</span><span class="trouble__result">배포 경로 2개 → 1개, 코드를 올리면(push) 빌드부터 Cloud Run 배포까지 자동으로 진행</span>
               </div>
               <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Supabase(PostgreSQL)</span><span class="chip">Prisma</span><span class="chip">Playwright</span><span class="chip">Docker</span><span class="chip">Cloud Run</span><span class="chip">GitHub Actions</span></div>
             </article>

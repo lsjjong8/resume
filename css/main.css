@@ -76,7 +76,17 @@ ul {
 
 ul > li {
   position: relative;
-  padding: 0.2rem 0 0.2rem 1rem;
+  padding: 0.45rem 0 0.45rem 1rem;
+  line-height: 1.65;
+}
+
+/* 프로젝트 안 소제목(Description·Tech Stack 등)과 본문 문단의 간격 */
+h5 {
+  margin: 2rem 0 0.6rem 0;
+}
+
+.row-right p {
+  line-height: 1.65;
 }
 
 ul > li:before {
@@ -124,7 +134,7 @@ ul > li.summary:before {
 }
 
 .project {
-  padding: 1.5rem 0; /* 위아래 왼오른 */
+  padding: 2.5rem 0; /* 위아래 왼오른 */
 }
 
 .project:first-child {

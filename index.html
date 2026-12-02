@@ -87,7 +87,7 @@
         </p>
         <p class="paragraph">
           약 10명 팀에서 병합된 PR의 약 21%를 맡았고,
-          <strong>AI 에이전트</strong>로 개발하며 코드 검토를 자동화하고, 여러 에이전트 작업을 동시에 운영합니다.
+          <strong>AI 에이전트</strong>로 개발하며 코드 검토 체계를 운영하고, 여러 에이전트 작업을 동시에 운영합니다.
           사람이 판단하고 AI가 실행하는 개발 방식을 팀에 정착시키는 일에 관심이 있습니다.
         </p>
       </section>
@@ -117,13 +117,13 @@
               <p>TypeScript, React, Node.js, VS Code Extension API, pnpm, Vitest, GitHub Actions, Claude Code</p>
               <h5>Key Contributions<span class="period-mark">.</span></h5>
               <ul>
-                <li><strong>편집기 개발 주도:</strong> 약 10개월간 편집기 관련 PR 315건 병합</li>
-                <li><strong>내보내기 통합:</strong> PDF·워드(DOCX)·한글(HWPX)·HTML·마크다운 5개 형식을 하나의 처리 과정으로 통합해, 어떤 형식이든 화면과 같은 결과가 나오도록 맞춤</li>
-                <li><strong>공통 규격 설계:</strong> 22개 패키지(편집기 6개 포함)가 함께 쓰는 데이터 연결 규격 설계·구축 - 편집기마다 데이터 연결 기능을 따로 만들지 않도록 공통화</li>
+                <li><strong>편집기 개발 주도:</strong> 편집기 관련 PR 315건 병합</li>
+                <li><strong>내보내기 통합:</strong> PDF·워드(DOCX)·한글(HWPX)·HTML·마크다운 5개 형식의 내보내기를 하나의 처리 과정으로 통합하고, 형식 사이의 출력 일관성(쪽 나눔 포함) 개선</li>
+                <li><strong>공통 규격 설계:</strong> 22개 패키지(편집기 6개 포함)가 함께 쓰는 데이터 연결 규격 설계·구축</li>
                 <li><strong>보안 강화:</strong> 외부 콘텐츠를 격리하고, 허용된 폴더 밖 파일 접근을 차단</li>
-                <li><strong>팀 개발 규칙:</strong> 자동 검사(CI) 절차 보강·운영, 설계 결정 기록(ADR) 48건 작성, 단위·화면 시험 파일 800여 개 운영, 동료 PR 56건 검토</li>
-                <li><strong>AI 에이전트 활용 개발:</strong> 코드 검토(구조·보안·성능·스타일 4개 관점)를 병렬로 수행해 하나의 리포트로 통합하는 개인 개발용 검토 체계 설계·운영(2026.06~), 여러 에이전트 작업을 동시에 운영 - 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 하는 방식으로 개발</li>
-                <li class="summary">→ 약 10명 팀에서 병합된 PR 2,670건 중 552건(약 21%) 담당</li>
+                <li><strong>팀 개발 규칙:</strong> 자동 검사(CI) 절차 보강·운영, 설계 결정 기록(ADR) 48건 작성, 단위·화면 요소 시험 파일 800여 개 운영, 동료 PR 56건 검토</li>
+                <li><strong>AI 에이전트 활용 개발:</strong> 코드 검토(구조·보안·성능·스타일 4개 관점)를 병렬로 수행하는 개인 개발용 검토 체계 설계·운영(2026.06~), 여러 에이전트 작업을 동시에 운영 - 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 하는 방식으로 개발</li>
+                <li class="summary">→ 약 10명 팀에서 저장소 전체에서 병합된 PR 2,670건 중 552건(약 21%) 담당</li>
               </ul>
               <h5>Trouble Shooting<span class="period-mark">.</span></h5>
               <div class="trouble">
@@ -146,7 +146,7 @@
               <h5>Key Contributions<span class="period-mark">.</span></h5>
               <ul>
                 <li><strong>배포 자동화:</strong> 여러 곳으로 나뉘어 있던 배포를 GitHub Actions 하나로 통합 - push 한 번으로 Docker 빌드부터 Google Cloud Run 배포까지 자동화</li>
-                <li><strong>협업 규칙:</strong> 협업 규칙이 없던 팀에 Git Flow 기반 브랜치 전략을 세워 문서로 정착</li>
+                <li><strong>협업 규칙:</strong> 협업 규칙이 없던 팀에 Git Flow 기반 브랜치 전략을 수립해 문서화</li>
                 <li><strong>DB 스키마 관리:</strong> Prisma 기반 스키마 동기화와 환경 비교 자동화를 도입해 개발·운영 환경 간 불일치 관리</li>
                 <li><strong>시험·문서:</strong> Playwright E2E 시험 안정화 개선, ISO/IEC/IEEE 15288 기반 시스템엔지니어링 문서 일부 작성</li>
               </ul>
@@ -300,10 +300,10 @@
               <p>사진 한 장으로 12타입 퍼스널 컬러와 얼굴형을 분석해 색 팔레트·염색 색상·컷 방향을 제안하는 정적 웹 (<a href="https://lsjjong8.github.io/personal-color-hairstyle-app/">바로 써 보기</a> · <a href="https://github.com/lsjjong8/personal-color-hairstyle-app">GitHub</a>)</p>
               <h5>Key Contributions<span class="period-mark">.</span></h5>
               <ul>
-                <li>얼굴 인식(MediaPipe)과 색 분석을 브라우저 안에서 처리하는 서버 없는 구조 설계 - 사진이 기기를 떠나지 않아 개인정보 수집이 생기지 않음</li>
+                <li>얼굴 인식(MediaPipe)과 색 분석을 브라우저 안에서 처리하는 서버 없는 구조 설계 - 사진을 서버로 보내지 않음</li>
                 <li>CIELAB 색공간 기반 판정 규칙과 조명 보정(눈 흰자 기준 색 보정·노출 정규화) 구현</li>
                 <li>공개 구현 5개·상용 서비스 3개를 비교 조사해 판정 기준 설계, 주요 설계 결정을 문서로 기록</li>
-                <li>자동 시험 224개(시험 파일 20개)로 판정 규칙 검증, GitHub Actions로 GitHub Pages 자동 배포</li>
+                <li>자동 시험 588개(시험 파일 20개)로 판정 규칙 검증, GitHub Actions로 GitHub Pages 자동 배포</li>
                 <li>AI 코딩 에이전트와 함께 개발 - 구현은 에이전트에게 맡기고 설계·검토·결정은 직접</li>
                 <li class="summary">→ 측정하지 않은 정확도는 주장하지 않고, 서비스의 한계를 README 첫머리에 먼저 공개</li>
               </ul>
@@ -326,7 +326,7 @@
                 <li>독립된 AI 리뷰어 2개가 모두 통과해야 반영되는 교차 검토 절차 운영</li>
                 <li>에이전트가 바꾼 코드를 사람이 이해했는지 문제로 확인하는 도구 제작</li>
                 <li>에이전트 세션·예약 작업의 상태를 픽셀 아트 마을 화면으로 보여 주는 상태판 제작 중</li>
-                <li class="summary">→ 저장소 4개, 커밋 약 2,160건 운영</li>
+                <li class="summary">→ 저장소 4개, 커밋 약 2,170건 운영</li>
               </ul>
               <h5>Tech Stack<span class="period-mark">.</span></h5>
               <p>Claude Code, MCP, Node.js, Python, Shell</p>
@@ -387,7 +387,7 @@
           <ul>
             <li>시스템 안정화 · 개발 표준화</li>
             <li>형상관리 · 배포 자동화 (Git, CI/CD, Docker)</li>
-            <li>AI 에이전트 기반 다축 검토 체계 (코드리뷰 · 문서 품질 평가)</li>
+            <li>AI 에이전트 기반 다축 코드 검토 체계</li>
           </ul>
         </div>
         <div class="other">

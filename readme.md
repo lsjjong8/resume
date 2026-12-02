@@ -1,7 +1,7 @@
 # 이승종 (Seungjong Lee) — Java·Spring / TypeScript·React 개발자
 
 Java·Spring 공공 시스템을 운영·고도화했고, 지금은 TypeScript·React로 문서 편집기 개발을 이끌고 있는 IT 경력 7년의 SW 개발자입니다.
-약 10명 팀에서 병합된 PR의 약 21%를 맡았고, AI 에이전트로 개발하며 코드 검토를 자동화하고, 여러 에이전트 작업을 동시에 운영합니다.
+약 10명 팀에서 병합된 PR의 약 21%를 맡았고, AI 에이전트로 개발하며 코드 검토 체계를 운영하고, 여러 에이전트 작업을 동시에 운영합니다.
 
 - 웹 이력서: https://lsjjong8.github.io/resume/
 - 구조화 이력서(JSON Resume): https://lsjjong8.github.io/resume/resume.json
@@ -11,16 +11,16 @@ Java·Spring 공공 시스템을 운영·고도화했고, 지금은 TypeScript·
 
 산업통상자원부 연구개발 과제에서 시스템엔지니어링 모델링 도구의 문서 편집기를 개발하고 있습니다.
 
-- 설계 데이터와 문서를 연결해, 데이터가 바뀌면 문서가 따라 갱신되는 편집기 개발 주도 (TypeScript, React, VS Code Extension API) — 약 10개월간 편집기 관련 PR 315건 병합
+- 설계 데이터와 문서를 연결해, 데이터가 바뀌면 문서가 따라 갱신되는 편집기 개발 주도 (TypeScript, React, VS Code Extension API) — 편집기 관련 PR 315건 병합
 - 문서를 PDF·DOCX·HWPX·HTML·마크다운 5개 형식으로 내보내는 과정을 하나로 통합 — 쪽 나누기 규칙이 일으킨 PDF 성능 회귀(문서 전체 배치 32회)를 찾아 결과 변화 없이 1회 배치로 복구
 - 22개 패키지(편집기 6개 포함)가 함께 쓰는 공통 데이터 연결 규격 설계·구축
-- 팀 개발 규칙 — 자동 검사(CI) 보강·운영, 설계 결정 기록 48건 작성, 단위·화면 시험 파일 800여 개 운영
+- 팀 개발 규칙 — 자동 검사(CI) 보강·운영, 설계 결정 기록 48건 작성, 단위·화면 요소 시험 파일 800여 개 운영
 - AI 에이전트 활용 개발 — 4개 관점 병렬 코드 검토 체계(개인 개발용) 설계·운영, 여러 에이전트 작업 동시 운영 — 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 하는 방식으로 개발
 
 ## 개인 프로젝트
 
-- **퍼스널 컬러·헤어스타일 제안 웹** ([바로 써 보기](https://lsjjong8.github.io/personal-color-hairstyle-app/) · [GitHub](https://github.com/lsjjong8/personal-color-hairstyle-app)) — 사진이 기기를 떠나지 않는 브라우저 안 처리, 자동 시험 224개, React 19·TypeScript·MediaPipe
-- **AI 에이전트 작업 체계 설계·운영** ([규칙·스킬 묶음](https://github.com/lsjjong8/claude-share)) — 기기 3대·9개 작업 흐름 운영, 저장소 4개·커밋 약 2,160건
+- **퍼스널 컬러·헤어스타일 제안 웹** ([바로 써 보기](https://lsjjong8.github.io/personal-color-hairstyle-app/) · [GitHub](https://github.com/lsjjong8/personal-color-hairstyle-app)) — 사진이 기기를 떠나지 않는 브라우저 안 처리, 자동 시험 588개, React 19·TypeScript·MediaPipe
+- **AI 에이전트 작업 체계 설계·운영** ([규칙·스킬 묶음](https://github.com/lsjjong8/claude-share)) — 기기 3대·9개 작업 흐름 운영, 저장소 4개·커밋 약 2,170건
 
 ## 경력
 

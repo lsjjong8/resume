@@ -319,10 +319,39 @@
                 <li>여러 세션이 같은 작업을 동시에 잡지 않도록, 작업 티켓을 원자적 이름 바꾸기(rename — 한 번에 성공하거나 실패하는 이동)로 먼저 옮긴 세션만 실행하는 규칙 설계</li>
                 <li>예약 작업 설정을 덮어쓰기 전에, 읽은 뒤 바뀌었으면 거부하는 낙관적 잠금(optimistic lock) 자동 검사(훅) 설계</li>
                 <li>한 모델이 놓친 문제를 다른 모델이 잡도록, 서로 다른 모델의 독립 리뷰어 2개가 모두 통과해야 반영되는 합의 관문(게이트) 운영 — 불합격이면 고친 뒤 새 리뷰어로 다시 검토, 최대 3회차(라운드)</li>
-                <li>에이전트가 바꾼 코드를 사람이 이해했는지 문제로 확인하는 도구, 이 체계를 마을 화면으로 보여 주는 「코딩 여관」 설계(아래 카드)</li>
+                <li>에이전트가 바꾼 코드를 사람이 이해했는지 문제로 확인하는 도구, 이해 확인 도구 「문제 은행」과 이 체계를 마을 화면으로 보여 주는 「코딩 여관」 설계(아래 카드)</li>
                 <li>저장소 4개 · 커밋 약 2,170건</li>
               </ul>
               <div class="chips"><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">Node.js</span><span class="chip">Python</span><span class="chip">Shell</span></div>
+            </div>
+          </article>
+          <article class="card card--static">
+            <div class="card__cover"><span class="card__badge" aria-hidden="true">QB</span><span class="card__period">2026.08 – 현재</span></div>
+            <div class="card__body">
+              <div class="card__category">교육학 설계 · 학습 도구</div>
+              <h3 class="card__name">문제 은행 — 지식 부채를 줄이는 이해 확인 도구</h3>
+              <p class="card__desc">AI 에이전트가 코드를 빠르게 바꿀수록, 사람이 이해하지 못한 채 쌓이는 「지식 부채」가 커집니다. 변경 내용으로 이해 확인 문제를 만들어 풀게 해, 코드 차이를 읽는 리뷰를 교육학 방식으로 바꾸는 도구를 설계했습니다.</p>
+              <ul class="bullets">
+                <li>검증된 문항 작성 기준(객관식 문항 결함 19기준·Haladyna 지침)을 규격으로 삼고, 결함을 자동으로 찾는 검사 도구 구현</li>
+                <li>서버 없이 파일 하나로 여는 문제 뷰어 — 채점·해설·문제 제기·오답 다시 내기, 해설 안 관계 그림</li>
+                <li>업무 코드 구성 요소 10개를 주제로 11세트·41문항과 문제 앞에 읽는 학습지 20장 — 문항은 저장소 밖에 보관</li>
+                <li>설계 결정 74건·ADR 8건 문서화. 문제의식·규격은 직접, 문항 생성·도구 구현은 에이전트. 간격 반복(SM-2)은 방식만 정한 단계(비공개 저장소)</li>
+              </ul>
+              <div class="chips"><span class="chip">문항 작성 기준</span><span class="chip">Claude Code</span><span class="chip">Node.js</span></div>
+            </div>
+          </article>
+          <article class="card card--static">
+            <div class="card__cover"><span class="card__badge" aria-hidden="true">PF</span><span class="card__period">2026.08 – 현재</span></div>
+            <div class="card__body">
+              <div class="card__category">다중 에이전트 · 의사결정 지원</div>
+              <h3 class="card__name">포트폴리오·자산 관리 — AI는 근거, 결정은 사람</h3>
+              <p class="card__desc">투자 원칙과 보유·관심 목록을 문서로 정해 두고, 판단이 필요할 때 여러 AI 에이전트가 나눠 조사·검증해 기록하는 개인 자산 관리 체계입니다. 에이전트는 근거를 만들고, 매매 결정은 사람이 합니다.</p>
+              <ul class="bullets">
+                <li>역할이 다른 조사 에이전트 4개(사업·재무·산업·위험)가 동시에 조사하고 리더가 종합 — 목표가 같은 가격 숫자는 어느 에이전트도 내지 못하게 막음</li>
+                <li>서로 다른 모델의 리뷰어 2명이 판단을 교차 검토하고, 외부 발언·리포트는 사실·추정·반증으로 가르는 사실검증 방식 운영</li>
+                <li>원칙 문서 → 판단 기록장 → 보유 조건(게이트)으로 이어지는 기록 체계, 원칙은 사람 승인으로만 개정 (종목·금액은 공개하지 않음, 비공개 저장소)</li>
+              </ul>
+              <div class="chips"><span class="chip">Claude Code</span><span class="chip">다중 에이전트</span><span class="chip">Codex</span></div>
             </div>
           </article>
           <article class="card card--static card--wide">

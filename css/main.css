@@ -130,3 +130,34 @@ ul > li.summary:before {
 .project:first-child {
   padding-top: 0;
 }
+
+/* 맨 위 직무 이름표 */
+.eyebrow {
+  display: inline-block;
+  margin: 3rem 0 0 0;
+  padding: 0.2rem 0.8rem;
+  border: 1px solid #494bbd;
+  border-radius: 999px;
+  color: #494bbd;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* 프로젝트별 문제 → 해결 상자 */
+.trouble {
+  margin: 0 0 1rem 0;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid #494bbd;
+  background: #f6f6fb;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.trouble p {
+  margin: 0.2rem 0;
+}
+
+.trouble strong {
+  margin-right: 0.6rem;
+  color: #494bbd;
+}

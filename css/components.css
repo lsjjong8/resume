@@ -326,7 +326,7 @@ a.contact-badge:hover {
 
 .trouble__result {
   font-weight: var(--fw-bold);
-  color: var(--color-strong);
+  color: var(--color-plum);  /* 강조는 이 한 곳에만 */
 }
 
 /* 4-7. 펼쳐 보기 */

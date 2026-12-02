@@ -5,20 +5,21 @@
 
 :root {
   /* 색 — 밝은 화면 */
-  --color-bg: #ffffff;
-  --color-panel: #f7f8fa;
+  --color-bg: #fbfbfd;
+  --color-panel: #eef0f5;
   --color-card: #ffffff;
-  --color-ink: #1b1e25;
-  --color-strong: #0b0d12;
-  --color-muted: #5d6472;
-  --color-faint: #6b7280;  /* 흰 바탕 대비 4.8:1 */
-  --color-line: #e8eaee;
-  --color-line-soft: #f1f2f5;
-  --color-accent: #494bbd;      /* 차분한 남보라 — 개편 전 이력서 색 */
-  --color-accent-ink: #3d3fa3;
-  --color-accent-soft: #f1f1fa;
-  --color-accent-line: #d9d9ee;
-  --color-btn: #171b23;
+  --color-ink: #1f2433;
+  --color-strong: #141824;
+  --color-muted: #5b6275;
+  --color-faint: #636a7a;
+  --color-line: #e3e6ee;
+  --color-line-soft: #eef0f5;
+  --color-accent: #39468f;      /* 남색 — 개편 전 남보라(#494bbd)를 더 깊고 차분하게 */
+  --color-accent-ink: #2f3a7a;
+  --color-accent-soft: #eceef8;
+  --color-accent-line: #d4d8ec;
+  --color-plum: #8a3a63;  /* 자두 — 「결과」 한 곳에만 */
+  --color-btn: #1f2433;
   --color-btn-ink: #ffffff;
   --color-on-accent: #ffffff;
   --brand-from: #494bbd;  /* 로고·파비콘 그라데이션 시작(남보라) */
@@ -89,22 +90,23 @@
 /* 색 — 어두운 화면 (사용자 기기 설정을 따른다) */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #0e1015;
-    --color-panel: #14171e;
-    --color-card: #171a22;
-    --color-ink: #dfe3ea;
+    --color-bg: #12141b;
+    --color-panel: #171a22;
+    --color-card: #1a1d26;
+    --color-ink: #e3e6ee;
     --color-strong: #f5f7fa;
-    --color-muted: #99a1ae;
-    --color-faint: #8a93a1;  /* 어두운 카드 대비 5.5:1 */
-    --color-line: #252a34;
-    --color-line-soft: #1c2028;
-    --color-accent: #9b9df0;
-    --color-accent-ink: #b3b4f5;
-    --color-accent-soft: #1b1c33;
-    --color-accent-line: #34356a;
-    --color-btn: #e9edf4;
-    --color-btn-ink: #0d0f14;
-    --color-on-accent: #0d0f14;
+    --color-muted: #a2a8b8;
+    --color-faint: #8b92a3;
+    --color-line: #282d39;
+    --color-line-soft: #1f232c;
+    --color-accent: #a3adf0;
+    --color-accent-ink: #b9c0f5;
+    --color-accent-soft: #1f2340;
+    --color-accent-line: #363d6b;
+    --color-plum: #e09ac0;  /* 자두 — 「결과」 한 곳에만 */
+    --color-btn: #e3e6ee;
+    --color-btn-ink: #12141b;
+    --color-on-accent: #12141b;
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px -16px rgba(0, 0, 0, 0.7);
     --shadow-lg: 0 6px 16px rgba(0, 0, 0, 0.42), 0 30px 60px -24px rgba(0, 0, 0, 0.85);
     color-scheme: dark;
@@ -124,19 +126,20 @@
 /* 인쇄할 때는 기기 설정과 관계없이 밝은 색으로 찍는다 */
 @media print {
   :root {
-    --color-bg: #ffffff;
-    --color-panel: #f7f8fa;
+    --color-bg: #fbfbfd;
+    --color-panel: #eef0f5;
     --color-card: #ffffff;
-    --color-ink: #1b1e25;
-    --color-strong: #0b0d12;
-    --color-muted: #5d6472;
-    --color-faint: #6b7280;
-    --color-line: #e8eaee;
-    --color-line-soft: #f1f2f5;
-    --color-accent: #494bbd;
-    --color-accent-ink: #3d3fa3;
-    --color-accent-soft: #f1f1fa;
-    --color-accent-line: #d9d9ee;
+    --color-ink: #1f2433;
+    --color-strong: #141824;
+    --color-muted: #5b6275;
+    --color-faint: #636a7a;
+    --color-line: #e3e6ee;
+    --color-line-soft: #eef0f5;
+    --color-accent: #39468f;
+    --color-accent-ink: #2f3a7a;
+    --color-accent-soft: #eceef8;
+    --color-accent-line: #d4d8ec;
+    --color-plum: #8a3a63;  /* 자두 — 「결과」 한 곳에만 */
     --shadow-sm: none;
     --shadow-lg: none;
     color-scheme: light;

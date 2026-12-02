@@ -154,7 +154,7 @@
                 <span class="trouble__key">해결</span><span>계측으로 원인을 찾고, 쪽 나눌 자리를 미리 표시한 뒤 문서 전체는 한 번만 배치하도록 변경. 실제 문서 35개로 쪽 나눔 위치를 대조해 차이 0 확인</span>
                 <span class="trouble__key">결과</span><span class="trouble__result">문서 전체 배치 32회 → 1회</span>
               </div>
-              <details class="more">
+              <details class="more" open>
                 <summary class="more__toggle">자세히</summary>
                 <div class="more__body">
                   <p>시스템 설계 정보를 문서로 작성하는 편집기. 설계 데이터를 문서에 넣으면 데이터가 바뀔 때 문서도 자동으로 갱신된다.</p>
@@ -371,6 +371,8 @@
           window.scrollTo({ top: 0, behavior: "auto" });
         }
         window.addEventListener("hashchange", route);
+        // 「자세히」는 기본으로 열어 두고(스크립트 없이 인쇄해도 보이게), 화면에서만 접는다
+        document.querySelectorAll("details.more").forEach(function (d) { d.open = false; });
         window.addEventListener("beforeprint", function () {
           document.querySelectorAll("details").forEach(function (d) { d.open = true; });
         });

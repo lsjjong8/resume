@@ -663,11 +663,14 @@ a.contact-badge:hover {
   }
 }
 
-/* 4-13. 인쇄 — 그림자를 빼고 펼쳐 보기를 연 채로 찍는다 */
+/* 4-13. 인쇄 — 그림자를 뺀다. 「자세히」는 HTML에서 기본으로 열려 있고 화면에서만 스크립트가 접는다 */
 @media print {
   .work,
   .card,
-  .stat {
+  .stat,
+  .contact-badge,
+  .stack,
+  .card__badge {
     box-shadow: none;
   }
 

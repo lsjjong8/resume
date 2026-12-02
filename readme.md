@@ -1,7 +1,7 @@
 # 이승종 (Seungjong Lee) — Java·Spring / TypeScript·React 개발자
 
 Java·Spring 공공 시스템을 운영·고도화했고, 지금은 TypeScript·React로 문서 편집기 개발을 이끌고 있는 IT 경력 8년의 SW 개발자입니다.
-약 10명 팀에서 병합된 PR의 약 21%를 맡았고, AI 에이전트로 개발하며 코드 검토 체계를 운영하고, 여러 에이전트 작업을 동시에 운영합니다.
+약 10명 팀에서 병합된 PR의 약 21%를 맡았고, AI 에이전트로 개발하며 개인 개발용 코드 검토 체계를 만들어 쓰고, 여러 에이전트 작업을 동시에 운영합니다.
 
 - 웹 이력서: https://lsjjong8.github.io/resume/
 - 구조화 이력서(JSON Resume): https://lsjjong8.github.io/resume/resume.json

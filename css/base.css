@@ -11,6 +11,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  scroll-padding-top: var(--scroll-pad);
 }
 
 body {
@@ -21,12 +22,13 @@ body {
   line-height: var(--lh-body);
   -webkit-font-smoothing: antialiased;
   word-break: keep-all;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
 }
 
 h1,
 h2,
 h3,
+h4,
 p,
 ul {
   margin: 0;
@@ -62,6 +64,30 @@ strong {
   border-radius: 6px;
 }
 
+/* 건너뛰기 링크 — 키보드로 처음 Tab을 누르면 나타난다 */
+.skip-link {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-btn);
+  color: var(--color-btn-ink);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* 글 이동용 머리글·본문은 직접 눌러 쓰는 것이 아니므로 초점 선을 키보드 사용 때만 보인다 */
+[tabindex="-1"]:focus:not(:focus-visible) {
+  outline: none;
+}
+
 /* 움직임을 줄여 달라는 기기 설정을 따른다 */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -70,5 +96,13 @@ strong {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* 윈도우 고대비 모드 — 색이 사라져도 현재 탭을 밑줄로 알린다 */
+@media (forced-colors: active) {
+  .nav__tab[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 }

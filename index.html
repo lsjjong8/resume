@@ -72,25 +72,30 @@
     <link rel="stylesheet" href="css/components.css" />
   </head>
   <body>
-    <nav class="nav" aria-label="이력서 메뉴">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+    <header class="nav">
       <div class="nav__inner">
         <a class="nav__brand" href="#v-about"><span class="nav__logo" aria-hidden="true">이</span><span class="nav__brand-text">이승종</span></a>
-        <div class="nav__tabs">
+        <nav class="nav__tabs" aria-label="이력서 메뉴">
           <a class="nav__tab" data-route="about" href="#v-about">소개</a>
           <a class="nav__tab" data-route="experience" href="#v-experience">경력</a>
           <a class="nav__tab" data-route="projects" href="#v-projects">프로젝트</a>
           <a class="nav__tab" data-route="skills" href="#v-skills">스킬</a>
-        </div>
-        <a class="nav__github" href="https://github.com/lsjjong8">GitHub ↗</a>
+        </nav>
+        <a class="nav__github" href="https://github.com/lsjjong8">GitHub <span aria-hidden="true">↗</span></a>
       </div>
-    </nav>
+    </header>
 
-    <main class="page">
+    <main class="page" id="main" tabindex="-1">
+      <!-- 쪽 제목 — 어느 탭에서나 h1이 하나 있도록 화면 전환 밖에 둔다 (다른 탭에서는 글자만 숨긴다) -->
+      <div class="hero" id="hero">
+        <span class="hero__kicker">Software Engineer · AI-assisted Development</span>
+        <h1 class="hero__name" id="h-about" tabindex="-1">이승종</h1>
+        <p class="hero__role">Java·Spring / TypeScript·React 개발자<span class="hero__role-sub">// IT 경력 8년</span></p>
+      </div>
+
       <!-- 소개 -->
       <section class="view" id="v-about" aria-label="소개">
-        <span class="hero__kicker">Software Engineer · AI-assisted Development</span>
-        <h1 class="hero__name">이승종</h1>
-        <p class="hero__role">Java·Spring / TypeScript·React 개발자<span class="hero__role-sub">// IT 경력 8년</span></p>
         <p class="hero__summary">
           JSP 화면이 많은 <strong>Java·Spring</strong> 공공 시스템을 운영·고도화했고, 지금은 <strong>TypeScript·React</strong>로
           문서 편집기 개발을 이끌고 있습니다. <strong>AI 에이전트</strong>로 개발하며 코드 검토 체계를 만들어 쓰고,
@@ -128,18 +133,18 @@
 
       <!-- 경력 -->
       <section class="view" id="v-experience" aria-labelledby="h-experience">
-        <h2 class="section-title" id="h-experience">경력</h2>
+        <h2 class="section-title" id="h-experience" tabindex="-1">경력</h2>
         <p class="lead">공공 SI 제안부터 시스템 운영, 기술 교육을 거쳐 지금은 연구개발 과제의 편집기 개발을 맡고 있습니다.</p>
 
         <div class="timeline">
           <div class="job">
-            <div class="job__head"><span class="job__company">아토스</span><span class="job__period">2025.07 – 재직중</span></div>
+            <div class="job__head"><h3 class="job__company">아토스</h3><span class="job__period">2025.07 – 재직중</span></div>
             <div class="job__meta">SW개발 · 연구개발 과제 수행</div>
 
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">VS Code 기반 모델링 도구의 문서 편집기 개발</h3>
+                  <h4 class="work__title">VS Code 기반 모델링 도구의 문서 편집기 개발</h4>
                   <div class="work__sub">2026.02 – 현재 · 산업통상자원부 연구개발 과제 「첨단산업용 시스템엔지니어링 웹기반 모델링 도구 개발」</div>
                 </div>
                 <div class="metric"><div class="metric__value">PR 315건</div><div class="metric__label">편집기 관련 병합 PR</div></div>
@@ -171,7 +176,7 @@
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">웹 기반 시스템엔지니어링 프로젝트 관리 도구 개발</h3>
+                  <h4 class="work__title">웹 기반 시스템엔지니어링 프로젝트 관리 도구 개발</h4>
                   <div class="work__sub">2025.07 – 2026.03 · 개발 표준화와 배포·운영 기반 구축 담당</div>
                 </div>
                 <div class="metric"><div class="metric__value">push 1번</div><div class="metric__label">빌드부터 Cloud Run 배포까지</div></div>
@@ -192,12 +197,12 @@
           </div>
 
           <div class="job job--past">
-            <div class="job__head"><span class="job__company">솔루션테크</span><span class="job__period">2023.09 – 2025.07</span></div>
+            <div class="job__head"><h3 class="job__company">솔루션테크</h3><span class="job__period">2023.09 – 2025.07</span></div>
             <div class="job__meta">기술교육 · 프로젝트 운영</div>
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">AWS 기반 Java·Spring 백엔드 개발자 양성</h3>
+                  <h4 class="work__title">AWS 기반 Java·Spring 백엔드 개발자 양성</h4>
                   <div class="work__sub">주강사 2개 기수 · 보조강사 약 3개 기수 (기수당 훈련생 5~7명)</div>
                 </div>
                 <div class="metric"><div class="metric__value">절반 이상</div><div class="metric__label">주강사 기수 훈련생 취업</div></div>
@@ -211,12 +216,12 @@
           </div>
 
           <div class="job job--past">
-            <div class="job__head"><span class="job__company">에이블정보기술</span><span class="job__period">2020.10 – 2023.04</span></div>
+            <div class="job__head"><h3 class="job__company">에이블정보기술</h3><span class="job__period">2020.10 – 2023.04</span></div>
             <div class="job__meta">시스템 운영·고도화</div>
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">산림청 공간정보서비스 운영 및 유지보수</h3>
+                  <h4 class="work__title">산림청 공간정보서비스 운영 및 유지보수</h4>
                   <div class="work__sub">2022.01 – 2023.04 · 산림공간정보서비스(map.forest.go.kr) 운영과 기능 개선</div>
                 </div>
                 <div class="metric"><div class="metric__value">EPSG:5179</div><div class="metric__label">시스템 좌표계 표준화</div></div>
@@ -232,7 +237,7 @@
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">산림청 국유림경영정보시스템 운영 및 유지보수</h3>
+                  <h4 class="work__title">산림청 국유림경영정보시스템 운영 및 유지보수</h4>
                   <div class="work__sub">2020.10 – 2021.12 · 본청과 지방청이 함께 쓰는 행정망 업무 시스템 (JSP 기반 다수 화면)</div>
                 </div>
                 <div class="metric"><div class="metric__value">JDK 7 → 8</div><div class="metric__label">DBCP → HikariCP</div></div>
@@ -252,12 +257,12 @@
           </div>
 
           <div class="job job--past">
-            <div class="job__head"><span class="job__company">㈜이노솔루텍</span><span class="job__period">2017.01 – 2019.01</span></div>
+            <div class="job__head"><h3 class="job__company">㈜이노솔루텍</h3><span class="job__period">2017.01 – 2019.01</span></div>
             <div class="job__meta">제안·표준화 · 문서화</div>
             <article class="work">
               <div class="work__top">
                 <div>
-                  <h3 class="work__title">공공기관 SI 제안 및 인증 업무</h3>
+                  <h4 class="work__title">공공기관 SI 제안 및 인증 업무</h4>
                   <div class="work__sub">유지보수·구축 사업 제안 총 36건</div>
                 </div>
                 <div class="metric"><div class="metric__value">95%</div><div class="metric__label">계속 사업 수주 18/19건</div></div>
@@ -273,7 +278,7 @@
 
       <!-- 사이드 프로젝트 -->
       <section class="view" id="v-projects" aria-labelledby="h-projects">
-        <h2 class="section-title" id="h-projects">사이드 프로젝트</h2>
+        <h2 class="section-title" id="h-projects" tabindex="-1">사이드 프로젝트</h2>
         <p class="lead">AI 코딩 에이전트와 함께 만든 개인 프로젝트입니다. 구현은 에이전트에게 맡기고 설계·검토·결정은 직접 했습니다.</p>
         <div class="cards">
           <article class="card">
@@ -291,7 +296,7 @@
               </ul>
               <div class="chips"><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Vitest</span><span class="chip">MediaPipe</span></div>
               <div class="card__links">
-                <a class="link-chip" href="https://lsjjong8.github.io/personal-color-hairstyle-app/" target="_blank" rel="noopener noreferrer"><span class="link-chip__icon">↗</span>바로 써 보기<span class="visually-hidden"> (새 탭)</span></a>
+                <a class="link-chip" href="https://lsjjong8.github.io/personal-color-hairstyle-app/" target="_blank" rel="noopener noreferrer"><span class="link-chip__icon" aria-hidden="true">↗</span>바로 써 보기<span class="visually-hidden"> (새 탭)</span></a>
               </div>
             </div>
           </article>
@@ -317,7 +322,7 @@
 
       <!-- 기술·학력·자격 -->
       <section class="view" id="v-skills" aria-labelledby="h-skills">
-        <h2 class="section-title" id="h-skills">기술 스택</h2>
+        <h2 class="section-title" id="h-skills" tabindex="-1">기술 스택</h2>
         <p class="lead">실무와 개인 프로젝트에서 사용한 기술입니다.</p>
         <div class="stack">
           <div class="stack__row"><div class="stack__key">Frontend</div><div class="stack__values"><span>TypeScript</span><span>React</span><span>Next.js</span><span>JavaScript·jQuery</span><span>VS Code Extension</span></div></div>
@@ -355,7 +360,11 @@
       // 주소의 #/이름 으로 보여 줄 화면을 고른다. 인쇄할 때는 모든 화면과 「자세히」를 펼친다.
       (function () {
         var VIEWS = { about: "v-about", experience: "v-experience", projects: "v-projects", skills: "v-skills" };
-        function route() {
+        var HEADINGS = { about: "h-about", experience: "h-experience", projects: "h-projects", skills: "h-skills" };
+        var hero = document.getElementById("hero");
+        var main = document.getElementById("main");
+        var current = null;
+        function route(moveFocus) {
           var hash = location.hash.replace(/^#\/?/, "").replace(/^v-/, "");
           var name = hash || "about";
           if (!VIEWS[name]) name = "about";
@@ -366,15 +375,37 @@
             if (tab.getAttribute("data-route") === name) tab.setAttribute("aria-current", "page");
             else tab.removeAttribute("aria-current");
           });
+          // 소개 탭이 아니면 쪽 제목(h1)은 글자만 숨기고 읽기 트리에는 남긴다
+          hero.classList.toggle("hero--compact", name !== "about");
           window.scrollTo({ top: 0, behavior: "auto" });
+          // 탭을 바꾼 뒤에는 보이는 화면의 제목으로 초점을 옮긴다 (처음 열 때는 옮기지 않는다)
+          if (moveFocus && name !== current) {
+            var heading = document.getElementById(HEADINGS[name]);
+            if (heading) heading.focus({ preventScroll: true });
+          }
+          current = name;
         }
-        window.addEventListener("hashchange", route);
+        window.addEventListener("hashchange", function () { route(true); });
+        // 건너뛰기 링크는 주소를 바꾸지 않고 본문으로 초점만 옮긴다
+        document.querySelector(".skip-link").addEventListener("click", function (e) {
+          e.preventDefault();
+          main.focus();
+        });
         // 「자세히」는 기본으로 열어 두고(스크립트 없이 인쇄해도 보이게), 화면에서만 접는다
+        var closedBefore = [];
         document.querySelectorAll("details.more").forEach(function (d) { d.open = false; });
         window.addEventListener("beforeprint", function () {
-          document.querySelectorAll("details").forEach(function (d) { d.open = true; });
+          closedBefore = [];
+          document.querySelectorAll("details").forEach(function (d) {
+            if (!d.open) closedBefore.push(d);
+            d.open = true;
+          });
         });
-        route();
+        window.addEventListener("afterprint", function () {
+          closedBefore.forEach(function (d) { d.open = false; });
+          closedBefore = [];
+        });
+        route(false);
       })();
     </script>
   </body>

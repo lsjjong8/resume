@@ -31,7 +31,7 @@
   --font-mono: "Cascadia Code", "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
 
   /* 글자 크기 — 작은 것부터 */
-  --fs-2xs: 0.72rem;
+  --fs-2xs: 0.75rem;
   --fs-xs: 0.78rem;
   --fs-sm: 0.84rem;
   --fs-md: 0.9rem;
@@ -77,6 +77,9 @@
   --page-max: 980px;
   --page-gutter: var(--space-6);
   --nav-height: 62px;
+  --target-min: 24px;  /* 누르는 칸 최소 크기 (WCAG 2.5.8) */
+  --timeline-indent: 30px;
+  --scroll-pad: calc(var(--nav-height) + var(--space-4));
 
   color-scheme: light;
 }
@@ -110,6 +113,8 @@
   :root {
     --fs-hero: 2.3rem;
     --page-gutter: var(--space-4);
+    --timeline-indent: 22px;
+    --scroll-pad: 7rem;  /* 메뉴가 두 줄이 될 때도 초점 칸을 가리지 않게 */
   }
 }
 

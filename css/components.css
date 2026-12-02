@@ -391,6 +391,61 @@ a.contact-badge:hover {
   box-shadow: var(--shadow-lg);
 }
 
+.card {
+  position: relative;
+}
+
+/* 제목 링크가 카드 전체를 덮어, 카드 어디를 눌러도 저장소로 간다 */
+.card__link {
+  color: inherit;
+}
+
+.card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.card__link:focus-visible {
+  outline: none;
+}
+
+.card:focus-within {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* 카드 안 다른 링크(바로 써 보기)는 덮개 위에 둔다 */
+.card__links {
+  position: relative;
+  z-index: 2;
+}
+
+/* 오른쪽 위 「새 탭으로 이동」 표시 */
+.card__external {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-line);
+  border-radius: 9px;
+  background: var(--color-card);
+  color: var(--color-accent-ink);
+  pointer-events: none;
+  transition: border-color 0.18s;
+}
+
+.card:hover .card__external {
+  border-color: var(--color-accent);
+}
+
 .card__cover {
   aspect-ratio: 16 / 7;
   display: flex;

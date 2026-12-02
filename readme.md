@@ -5,7 +5,7 @@ JSP 화면이 많은 Java·Spring 공공 시스템을 운영·고도화했고, �
 
 - 웹 이력서: https://lsjjong8.github.io/resume/
 - 구조화 이력서(JSON Resume): https://lsjjong8.github.io/resume/resume.json
-- 이메일: lsjjong8@naver.com
+- 이메일: lsjjong8@gmail.com
 
 ## 지금 하는 일
 

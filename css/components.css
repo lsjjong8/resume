@@ -459,6 +459,31 @@ a.contact-badge:hover {
   background: radial-gradient(120% 140% at 25% 15%, var(--color-accent-soft), var(--color-panel));
 }
 
+/* 표지에 화면 썸네일을 쓰는 카드 — 그림이 칸을 채우고 기간은 왼쪽 위에 얹는다 */
+.card__cover--shot {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-panel);
+}
+
+.card__shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__cover--shot .card__period {
+  position: absolute;
+  left: var(--space-3);
+  top: var(--space-3);
+  padding: 2px var(--space-2);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: var(--color-card);
+}
+
 .card__badge {
   width: 54px;
   height: 54px;

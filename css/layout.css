@@ -176,9 +176,9 @@
 
 .lead {
   max-width: 68ch;
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-10);
   font-size: 1rem;
-  line-height: 1.8;
+  line-height: var(--lh-body);
   color: var(--color-muted);
 }
 

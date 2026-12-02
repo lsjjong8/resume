@@ -43,7 +43,7 @@
 }
 
 .hero__contact {
-  margin-top: var(--space-6);
+  margin-top: var(--space-8);
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
@@ -81,21 +81,21 @@ a.contact-badge:hover {
 /* 4-2. 숫자 카드 */
 /* 숫자 카드 위 작은 제목 — 「하는 일」 설명 다음에 숫자가 이어지게 한다 */
 .stats__title {
-  margin-top: var(--space-10);
+  margin-top: var(--space-13);
   font-size: 0.98rem;
   font-weight: var(--fw-bold);
   color: var(--color-strong);
 }
 
 .stats__title + .stats {
-  margin-top: var(--space-3);
+  margin-top: var(--space-4);
 }
 
 .stats {
   margin-top: var(--space-10);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-3);
+  gap: var(--space-4);
 }
 
 .stat {
@@ -120,16 +120,16 @@ a.contact-badge:hover {
 }
 
 .stat__label {
-  margin-top: 9px;
+  margin-top: var(--space-3);
   font-size: var(--fs-sm);
-  line-height: 1.45;
+  line-height: 1.6;
   color: var(--color-muted);
 }
 
 /* 4-3. 강점 3칸 */
 .focus {
-  margin-top: var(--space-7);
-  padding: var(--space-6) 26px;
+  margin-top: var(--space-10);
+  padding: var(--space-8);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-xl);
   background: var(--color-panel);
@@ -138,11 +138,11 @@ a.contact-badge:hover {
 .focus__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: var(--space-8);
 }
 
 .focus__title {
-  margin-bottom: 6px;
+  margin-bottom: var(--space-3);
   display: flex;
   align-items: center;
   gap: 9px;
@@ -162,7 +162,7 @@ a.contact-badge:hover {
 
 .focus__text {
   font-size: var(--fs-md);
-  line-height: 1.65;
+  line-height: var(--lh-body);
   color: var(--color-muted);
 }
 
@@ -187,7 +187,7 @@ a.contact-badge:hover {
 }
 
 .job + .job {
-  margin-top: var(--space-11);
+  margin-top: var(--space-14);
 }
 
 .job::before {
@@ -234,15 +234,15 @@ a.contact-badge:hover {
 }
 
 .job__meta {
-  margin-top: var(--space-1);
+  margin-top: var(--space-2);
   font-size: var(--fs-sm);
   color: var(--color-muted);
 }
 
 /* 4-5. 프로젝트 카드 (경력 안) */
 .work {
-  margin-top: 18px;
-  padding: 18px var(--space-5);
+  margin-top: var(--space-6);
+  padding: var(--space-6);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
   background: var(--color-card);
@@ -252,7 +252,7 @@ a.contact-badge:hover {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: var(--space-5);
 }
 
 .work__title {
@@ -263,7 +263,7 @@ a.contact-badge:hover {
 }
 
 .work__sub {
-  margin-top: 2px;
+  margin-top: var(--space-1);
   font-size: var(--fs-sm);
   color: var(--color-muted);
 }
@@ -299,17 +299,17 @@ a.contact-badge:hover {
 
 /* 4-6. 문제 → 해결 → 결과 상자 */
 .trouble {
-  margin-top: 14px;
-  padding: 11px 15px;
+  margin-top: var(--space-5);
+  padding: 14px 18px;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  gap: var(--space-1) var(--space-3);
+  gap: var(--space-2) var(--space-4);
   border: 1px solid var(--color-line);
   border-left: 3px solid var(--color-accent);
   border-radius: var(--radius-md);
   background: var(--color-panel);
   font-size: 0.88rem;
-  line-height: 1.6;
+  line-height: 1.8;
 }
 
 .trouble__key {
@@ -325,7 +325,7 @@ a.contact-badge:hover {
 
 /* 4-7. 펼쳐 보기 */
 .more {
-  margin-top: var(--space-3);
+  margin-top: var(--space-4);
 }
 
 .more__toggle {
@@ -363,13 +363,13 @@ a.contact-badge:hover {
 }
 
 .more__body {
-  margin-top: 10px;
+  margin-top: var(--space-3);
   padding-top: var(--space-3);
   border-top: 1px dashed var(--color-line);
 }
 
 .more__body p {
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--space-3);
   font-size: var(--fs-md);
   line-height: var(--lh-body);
   color: var(--color-muted);
@@ -379,7 +379,7 @@ a.contact-badge:hover {
 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-5);
+  gap: var(--space-7);
 }
 
 .card {
@@ -538,7 +538,7 @@ a.contact-badge:hover {
   flex: 1;
   display: flex;
   flex-direction: column;
-  padding: 18px var(--space-5) var(--space-5);
+  padding: var(--space-6);
 }
 
 .card__category {
@@ -548,24 +548,24 @@ a.contact-badge:hover {
 }
 
 .card__name {
-  margin-top: 6px;
+  margin-top: var(--space-2);
   font-size: 1.16rem;
   font-weight: var(--fw-heavy);
-  line-height: 1.35;
+  line-height: 1.45;
   letter-spacing: -0.02em;
   color: var(--color-strong);
 }
 
 .card__desc {
   flex: 1;
-  margin-top: var(--space-2);
+  margin-top: var(--space-3);
   font-size: var(--fs-md);
-  line-height: 1.65;
+  line-height: var(--lh-body);
   color: var(--color-muted);
 }
 
 .card__links {
-  margin-top: 14px;
+  margin-top: var(--space-4);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
@@ -584,7 +584,7 @@ a.contact-badge:hover {
   grid-template-columns: 150px minmax(0, 1fr);
   align-items: baseline;
   gap: var(--space-4);
-  padding: 15px var(--space-5);
+  padding: 18px var(--space-6);
   border-top: 1px solid var(--color-line-soft);
 }
 
@@ -615,8 +615,8 @@ a.contact-badge:hover {
 
 /* 4-10. 학력·자격 판 */
 .info {
-  margin-top: var(--space-7);
-  padding: var(--space-6) 26px;
+  margin-top: var(--space-10);
+  padding: var(--space-8);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-xl);
   background: var(--color-panel);
@@ -625,11 +625,11 @@ a.contact-badge:hover {
 .info__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-7);
+  gap: var(--space-10);
 }
 
 .info__heading {
-  margin-bottom: 6px;
+  margin-bottom: var(--space-3);
   display: flex;
   align-items: center;
   gap: 9px;
@@ -640,14 +640,14 @@ a.contact-badge:hover {
 
 .info__heading + .info__heading,
 .info__row + .info__heading {
-  margin-top: 18px;
+  margin-top: var(--space-6);
 }
 
 .info__row {
   display: flex;
   justify-content: space-between;
   gap: 14px;
-  padding: 11px 0;
+  padding: 14px 0;
   border-top: 1px solid var(--color-line);
 }
 
@@ -676,19 +676,19 @@ a.contact-badge:hover {
 
 /* 4-11. 공통 작은 부품 */
 .bullets {
-  margin-top: var(--space-3);
+  margin-top: var(--space-4);
   padding: 0;
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--space-2);
 }
 
 .bullets li {
   position: relative;
   padding-left: 18px;
   font-size: var(--fs-base);
-  line-height: 1.65;
+  line-height: var(--lh-body);
 }
 
 .bullets li::before {
@@ -704,7 +704,7 @@ a.contact-badge:hover {
 }
 
 .chips {
-  margin-top: var(--space-3);
+  margin-top: var(--space-4);
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
